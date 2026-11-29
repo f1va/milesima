@@ -1,94 +1,106 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "hero": {
     "kicker": "Tema del día",
-    "title": "Antonelli y Mercedes dominan el viernes en Qatar",
-    "summary": "Antonelli lideró las dos prácticas; Colapinto fue 15.º en la FP2 y Checo 21.º en la FP1.",
-    "article": "antonelli-domina-viernes-qatar",
+    "title": "Russell saca la pole en Qatar; Mercedes 1-2",
+    "summary": "Russell superó por 0.128 s a Antonelli; Colapinto saldrá 14.º y los Cadillac, al fondo.",
+    "article": "russell-pole-qatar-2026",
     "topics": [
-      "colapinto-15-fp2-qatar-frenos-alpine",
-      "checo-21-fp1-qatar-cadillac",
-      "hamilton-para-en-pista-fp2-qatar",
-      "horarios-gp-qatar-2026"
+      "colapinto-14-parrilla-qatar-2026",
+      "checo-22-parrilla-qatar-2026",
+      "hadjar-supera-verstappen-quali-qatar",
+      "horarios-carrera-qatar-domingo"
     ]
   },
   "articles": [
     {
-      "id": "antonelli-domina-viernes-qatar",
+      "id": "russell-pole-qatar-2026",
       "cat": "carrera",
-      "date": "2026-11-28",
-      "title": "Antonelli manda en Lusail y Mercedes domina el viernes",
-      "summary": "Kimi Antonelli fue el más rápido en las dos prácticas de Qatar, con Russell segundo en ambas.",
+      "date": "2026-11-29",
+      "title": "Russell logra la pole en Qatar y Mercedes hace el 1-2",
+      "summary": "Russell fue el más rápido en los tres segmentos y quedó 0.128 s por delante de Antonelli.",
       "body": [
-        "Kimi Antonelli cerró el viernes en Qatar con el mejor tiempo de las dos prácticas libres, según los reportes de la jornada.",
-        "En la práctica 1 marcó 1:23.217 y George Russell quedó a 0.507 s. Isack Hadjar (Red Bull) fue tercero, a 0.661 s.",
-        "En la práctica 2 Antonelli mejoró a 1:23.077 con neumático medio. Russell fue segundo a 0.127 s, y Lando Norris y Oscar Piastri fueron tercero y cuarto, separados por solo 0.027 s.",
-        "Max Verstappen fue quinto, seguido de Hadjar. Charles Leclerc y Lewis Hamilton, séptimo y octavo, quedaron a más de un segundo del líder.",
-        "La sesión tuvo dos banderas rojas y se alargó 13 minutos. Según los reportes, ni Antonelli ni Russell completaron una vuelta limpia con blandos.",
-        "Lo que hay que observar: si Mercedes mantiene esa ventaja cuando todos usen neumático blando en la clasificación."
+        "George Russell saldrá desde la pole en el GP de Qatar, con Kimi Antonelli a su lado en la primera fila, según los reportes de la clasificación.",
+        "Su vuelta de 1:21.695 le bastó para superar a Antonelli por 0.128 s. Se reporta que fue el más rápido en Q1, Q2 y Q3 y que hizo la pole en su primer intento de Q3.",
+        "Es su sexta pole de la temporada y la primera desde Azerbaiyán, además del primer 1-2 de Mercedes en clasificación desde Canadá, en mayo.",
+        "Lando Norris fue tercero y Oscar Piastri cuarto, formando una segunda fila de McLaren. Isack Hadjar (Red Bull) fue quinto, por delante de Max Verstappen.",
+        "Según los titulares de la jornada, Antonelli se molestó por tener que salir primero a pista en Q3 y Mercedes no accedió a su petición. No pude consultar el detalle, así que no lo desarrollo.",
+        "Lo que hay que observar: la salida. Con dos Mercedes en primera fila, la primera curva puede definir si Russell o Antonelli manda la carrera."
       ],
       "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/fp2-antonelli-tops-extended-second-practice-from-russell-and-norris-in-qatar.6jAa2kcIAVqOPHW30oipfm",
-      "img": "img/noticias/antonelli-ventaja-84.jpg",
-      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
-      "imgAlt": "Kimi Antonelli celebrando"
+      "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi",
+      "img": "img/noticias/russell-austria.jpg",
+      "imgCredit": "Lukas Raich · CC BY-SA 4.0 · Wikimedia Commons",
+      "imgAlt": "George Russell con el Mercedes"
     },
     {
-      "id": "colapinto-15-fp2-qatar-frenos-alpine",
+      "id": "colapinto-14-parrilla-qatar-2026",
       "cat": "pilotos",
-      "date": "2026-11-28",
-      "title": "Colapinto termina 15.º en la FP2 de Qatar",
-      "summary": "Una jornada complicada para Alpine, con problemas de frenos y un trompo de Gasly.",
+      "date": "2026-11-29",
+      "title": "Colapinto largará 14.º en Qatar",
+      "summary": "El argentino de Alpine quedó fuera del top 10 por 0.532 s, según una de las tablas publicadas.",
       "body": [
-        "Franco Colapinto fue 12.º en la práctica 1 de Qatar, a 2.192 s de Antonelli, y 15.º en la práctica 2.",
-        "En la segunda sesión su mejor vuelta fue 1:25.733, a 2.656 s del líder. Medios argentinos la describieron como una jornada difícil para Alpine.",
-        "Según lo publicado, el equipo tuvo inconvenientes con los frenos. Pierre Gasly además se salió en la grava de la curva 14 y no pudo seguir, lo que provocó una de las banderas rojas.",
-        "Las interrupciones limitaron el trabajo de ritmo en ambas prácticas, por lo que es difícil sacar conclusiones.",
-        "Lo que hay que observar: la práctica 3 del sábado (11:30 en Argentina) para ver si Alpine corrige los frenos antes de la clasificación."
+        "Franco Colapinto saldrá 14.º en el GP de Qatar, según la parrilla publicada tras la clasificación.",
+        "Una de las tablas consultadas indica que se quedó a 0.532 s de entrar al top 10. Las fuentes no coinciden en si cayó en Q1 o en Q2, así que no lo precisamos.",
+        "El viernes Alpine había tenido problemas de frenos y interrupciones que limitaron su trabajo en pista.",
+        "Lo que hay que observar: la estrategia de neumáticos. Salir desde mitad de parrilla en Lusail permite buscar ganar posiciones con una parada distinta."
       ],
-      "source": "Canal Showsport",
-      "url": "https://canalshowsport.com.ar/colapinto-finalizo-15-en-la-segunda-practica-libre-del-gran-premio-de-qatar/",
+      "source": "RaceFans",
+      "url": "https://www.racefans.net/2026/11/28/2026-qatar-grand-prix-grid/",
       "img": "img/noticias/colapinto-13-sepang.jpg",
       "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
-      "imgAlt": "Franco Colapinto"
+      "imgAlt": "Franco Colapinto con el Alpine"
     },
     {
-      "id": "checo-21-fp1-qatar-cadillac",
+      "id": "checo-22-parrilla-qatar-2026",
       "cat": "pilotos",
-      "date": "2026-11-28",
-      "title": "Checo arranca Qatar 21.º en la práctica 1",
-      "summary": "El mexicano quedó a 3.469 s de Antonelli, según la tabla de F1i; solo Bottas fue más lento.",
+      "date": "2026-11-29",
+      "title": "Checo y Bottas cierran la parrilla de Qatar con Cadillac",
+      "summary": "Según Yahoo Sports, Bottas saldrá 21.º y Checo Pérez 22.º; hay sanciones pendientes de confirmar.",
       "body": [
-        "Checo Pérez terminó la práctica 1 del GP de Qatar en el lugar 21, según la tabla publicada por F1i.",
-        "Su diferencia con Antonelli fue de 3.469 s. Solo su compañero Valtteri Bottas quedó por detrás.",
-        "Es el primer fin de semana en que Checo debe cumplir cinco puestos de castigo en parrilla por el choque con Câmara en Las Vegas.",
-        "No pude confirmar su resultado de la práctica 2, así que no lo incluyo.",
-        "Lo que hay que observar: el ritmo de Cadillac en tandas largas, más que la vuelta rápida, dado el castigo."
+        "Los dos Cadillac quedaron al fondo de la parrilla en Qatar: Valtteri Bottas en el lugar 21 y Checo Pérez en el 22, según la lista de Yahoo Sports.",
+        "Checo llegaba con un castigo de cinco lugares por el choque con Câmara en Las Vegas, publicado en nuestras notas previas.",
+        "Las fuentes difieren sobre qué sanciones se aplicaron a la parrilla final, y un medio habla de dos penalizaciones. No pude confirmar la posición definitiva de Checo.",
+        "Lo que hay que observar: el ritmo de carrera de Cadillac en tandas largas y si hay safety car, que suele abrir oportunidades al fondo."
       ],
-      "source": "F1i",
-      "url": "https://f1i.com/news/578921-qatar-grand-prix-free-practice-1-results-4.html",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/f1/articles/2026-f1-qatar-qualifying-results-190023110.html",
       "img": "img/noticias/checo-19-sepang.jpg",
       "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
-      "imgAlt": "Checo Pérez"
+      "imgAlt": "Sergio Pérez con el Cadillac"
     },
     {
-      "id": "hamilton-para-en-pista-fp2-qatar",
+      "id": "hadjar-supera-verstappen-quali-qatar",
       "cat": "equipos",
-      "date": "2026-11-28",
-      "title": "Hamilton se detiene en pista en la FP2 de Qatar",
-      "summary": "El piloto de Ferrari reportó un problema de motor; terminó octavo, a más de un segundo de Antonelli.",
+      "date": "2026-11-29",
+      "title": "Hadjar supera a Verstappen en la clasificación de Qatar",
+      "summary": "Hadjar saldrá quinto y Verstappen sexto, según la parrilla publicada.",
       "body": [
-        "Lewis Hamilton detuvo su Ferrari en pista hacia el final de la práctica 2 en Qatar, según los reportes de la sesión.",
-        "Por radio habló de un problema con el motor. Su mejor tiempo lo dejó octavo, a más de un segundo de Antonelli.",
-        "Charles Leclerc fue séptimo, también a más de un segundo del líder.",
-        "Ferrari no había detallado la causa en lo que pude consultar, así que queda pendiente saber si habrá cambio de componentes.",
-        "Lo que hay que observar: si Ferrari tiene que cambiar elementos del motor y eso trae castigo en parrilla."
+        "Isack Hadjar clasificó quinto y superó a su compañero Max Verstappen, que saldrá sexto, según los reportes y la lista de Yahoo Sports.",
+        "El viernes ya habían estado cerca: Hadjar fue tercero en la FP1 y sexto en la FP2, con Verstappen quinto en esa segunda práctica.",
+        "Detrás saldrá Charles Leclerc (séptimo), y Lewis Hamilton noveno, según la misma tabla.",
+        "Lo que hay que observar: si Red Bull aprovecha la salida para presionar a McLaren."
       ],
-      "source": "TSN",
-      "url": "https://www.tsn.ca/motorsports/formula-1/article/antonelli-quickest-again-in-fp2-at-qatar-gp-hamilton-stops-on-track-n1-50603962/",
-      "img": "img/noticias/hamilton-quali-sepang.jpg",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/f1/articles/f1-qualifying-results-full-starting-174500792.html",
+      "img": "img/noticias/verstappen-fp2-sepang.jpg",
       "imgCredit": "Liauzh · CC BY-SA 4.0 · Wikimedia Commons",
-      "imgAlt": "Lewis Hamilton con el Ferrari"
+      "imgAlt": "Max Verstappen con el Red Bull"
+    },
+    {
+      "id": "horarios-carrera-qatar-domingo",
+      "cat": "carrera",
+      "date": "2026-11-29",
+      "title": "Horarios de hoy: la carrera de Qatar es a las 16:00 UTC",
+      "summary": "La carrera en Lusail empieza a las 10:00 en el centro de México y a las 13:00 en Argentina.",
+      "body": [
+        "Hoy domingo 29 de noviembre se corre el GP de Qatar en Lusail. La salida es a las 16:00 UTC.",
+        "Centro de México: 10:00. Colombia, Ecuador y Perú: 11:00. Argentina: 13:00.",
+        "Russell sale desde la pole, con Antonelli segundo y Norris tercero.",
+        "Los horarios están sujetos a cambios; confirma en el programa oficial."
+      ],
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/f1/races/gp-qatar"
     },
     {
       "id": "antonelli-campeon-lidera-98-puntos",
@@ -107,22 +119,6 @@
       "img": "img/noticias/antonelli-ventaja-84.jpg",
       "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
       "imgAlt": "Kimi Antonelli celebrando"
-    },
-    {
-      "id": "horarios-gp-qatar-2026",
-      "cat": "carrera",
-      "date": "2026-11-28",
-      "title": "Horarios del GP de Qatar: sesiones y carrera",
-      "summary": "Hoy sábado hay práctica 3 y clasificación; la carrera es mañana a las 16:00 UTC.",
-      "body": [
-        "El GP de Qatar se corre del 27 al 29 de noviembre en Lusail. Las fuentes consultadas no lo listan con sprint; confirma en el programa oficial.",
-        "Hoy sábado 28: práctica 3 (14:30 UTC) a las 8:30 en centro de México, 9:30 en Colombia/Ecuador/Perú y 11:30 en Argentina.",
-        "Clasificación (18:00 UTC): 12:00 en centro de México, 13:00 en Colombia/Ecuador/Perú y 15:00 en Argentina.",
-        "Domingo 29: carrera (16:00 UTC) a las 10:00 en centro de México, 11:00 en Colombia/Ecuador/Perú y 13:00 en Argentina.",
-        "Los horarios están sujetos a cambios."
-      ],
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/f1/races/gp-qatar"
     }
   ]
 }

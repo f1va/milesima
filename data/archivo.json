@@ -1,6 +1,99 @@
 {
   "articles": [
     {
+      "id": "antonelli-domina-viernes-qatar",
+      "cat": "carrera",
+      "date": "2026-11-28",
+      "title": "Antonelli manda en Lusail y Mercedes domina el viernes",
+      "summary": "Kimi Antonelli fue el más rápido en las dos prácticas de Qatar, con Russell segundo en ambas.",
+      "body": [
+        "Kimi Antonelli cerró el viernes en Qatar con el mejor tiempo de las dos prácticas libres, según los reportes de la jornada.",
+        "En la práctica 1 marcó 1:23.217 y George Russell quedó a 0.507 s. Isack Hadjar (Red Bull) fue tercero, a 0.661 s.",
+        "En la práctica 2 Antonelli mejoró a 1:23.077 con neumático medio. Russell fue segundo a 0.127 s, y Lando Norris y Oscar Piastri fueron tercero y cuarto, separados por solo 0.027 s.",
+        "Max Verstappen fue quinto, seguido de Hadjar. Charles Leclerc y Lewis Hamilton, séptimo y octavo, quedaron a más de un segundo del líder.",
+        "La sesión tuvo dos banderas rojas y se alargó 13 minutos. Según los reportes, ni Antonelli ni Russell completaron una vuelta limpia con blandos.",
+        "Lo que hay que observar: si Mercedes mantiene esa ventaja cuando todos usen neumático blando en la clasificación."
+      ],
+      "source": "Formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/fp2-antonelli-tops-extended-second-practice-from-russell-and-norris-in-qatar.6jAa2kcIAVqOPHW30oipfm",
+      "img": "img/noticias/antonelli-ventaja-84.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Kimi Antonelli celebrando"
+    },
+    {
+      "id": "colapinto-15-fp2-qatar-frenos-alpine",
+      "cat": "pilotos",
+      "date": "2026-11-28",
+      "title": "Colapinto termina 15.º en la FP2 de Qatar",
+      "summary": "Una jornada complicada para Alpine, con problemas de frenos y un trompo de Gasly.",
+      "body": [
+        "Franco Colapinto fue 12.º en la práctica 1 de Qatar, a 2.192 s de Antonelli, y 15.º en la práctica 2.",
+        "En la segunda sesión su mejor vuelta fue 1:25.733, a 2.656 s del líder. Medios argentinos la describieron como una jornada difícil para Alpine.",
+        "Según lo publicado, el equipo tuvo inconvenientes con los frenos. Pierre Gasly además se salió en la grava de la curva 14 y no pudo seguir, lo que provocó una de las banderas rojas.",
+        "Las interrupciones limitaron el trabajo de ritmo en ambas prácticas, por lo que es difícil sacar conclusiones.",
+        "Lo que hay que observar: la práctica 3 del sábado (11:30 en Argentina) para ver si Alpine corrige los frenos antes de la clasificación."
+      ],
+      "source": "Canal Showsport",
+      "url": "https://canalshowsport.com.ar/colapinto-finalizo-15-en-la-segunda-practica-libre-del-gran-premio-de-qatar/",
+      "img": "img/noticias/colapinto-13-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Franco Colapinto"
+    },
+    {
+      "id": "checo-21-fp1-qatar-cadillac",
+      "cat": "pilotos",
+      "date": "2026-11-28",
+      "title": "Checo arranca Qatar 21.º en la práctica 1",
+      "summary": "El mexicano quedó a 3.469 s de Antonelli, según la tabla de F1i; solo Bottas fue más lento.",
+      "body": [
+        "Checo Pérez terminó la práctica 1 del GP de Qatar en el lugar 21, según la tabla publicada por F1i.",
+        "Su diferencia con Antonelli fue de 3.469 s. Solo su compañero Valtteri Bottas quedó por detrás.",
+        "Es el primer fin de semana en que Checo debe cumplir cinco puestos de castigo en parrilla por el choque con Câmara en Las Vegas.",
+        "No pude confirmar su resultado de la práctica 2, así que no lo incluyo.",
+        "Lo que hay que observar: el ritmo de Cadillac en tandas largas, más que la vuelta rápida, dado el castigo."
+      ],
+      "source": "F1i",
+      "url": "https://f1i.com/news/578921-qatar-grand-prix-free-practice-1-results-4.html",
+      "img": "img/noticias/checo-19-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Checo Pérez"
+    },
+    {
+      "id": "hamilton-para-en-pista-fp2-qatar",
+      "cat": "equipos",
+      "date": "2026-11-28",
+      "title": "Hamilton se detiene en pista en la FP2 de Qatar",
+      "summary": "El piloto de Ferrari reportó un problema de motor; terminó octavo, a más de un segundo de Antonelli.",
+      "body": [
+        "Lewis Hamilton detuvo su Ferrari en pista hacia el final de la práctica 2 en Qatar, según los reportes de la sesión.",
+        "Por radio habló de un problema con el motor. Su mejor tiempo lo dejó octavo, a más de un segundo de Antonelli.",
+        "Charles Leclerc fue séptimo, también a más de un segundo del líder.",
+        "Ferrari no había detallado la causa en lo que pude consultar, así que queda pendiente saber si habrá cambio de componentes.",
+        "Lo que hay que observar: si Ferrari tiene que cambiar elementos del motor y eso trae castigo en parrilla."
+      ],
+      "source": "TSN",
+      "url": "https://www.tsn.ca/motorsports/formula-1/article/antonelli-quickest-again-in-fp2-at-qatar-gp-hamilton-stops-on-track-n1-50603962/",
+      "img": "img/noticias/hamilton-quali-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY-SA 4.0 · Wikimedia Commons",
+      "imgAlt": "Lewis Hamilton con el Ferrari"
+    },
+    {
+      "id": "horarios-gp-qatar-2026",
+      "cat": "carrera",
+      "date": "2026-11-28",
+      "title": "Horarios del GP de Qatar: sesiones y carrera",
+      "summary": "Hoy sábado hay práctica 3 y clasificación; la carrera es mañana a las 16:00 UTC.",
+      "body": [
+        "El GP de Qatar se corre del 27 al 29 de noviembre en Lusail. Las fuentes consultadas no lo listan con sprint; confirma en el programa oficial.",
+        "Hoy sábado 28: práctica 3 (14:30 UTC) a las 8:30 en centro de México, 9:30 en Colombia/Ecuador/Perú y 11:30 en Argentina.",
+        "Clasificación (18:00 UTC): 12:00 en centro de México, 13:00 en Colombia/Ecuador/Perú y 15:00 en Argentina.",
+        "Domingo 29: carrera (16:00 UTC) a las 10:00 en centro de México, 11:00 en Colombia/Ecuador/Perú y 13:00 en Argentina.",
+        "Los horarios están sujetos a cambios."
+      ],
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/f1/races/gp-qatar"
+    },
+    {
       "id": "colapinto-advierte-lusail-castiga-errores",
       "cat": "pilotos",
       "date": "2026-11-26",
