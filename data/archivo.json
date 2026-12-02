@@ -1,6 +1,113 @@
 {
   "articles": [
     {
+      "id": "russell-pole-qatar-2026",
+      "cat": "carrera",
+      "date": "2026-11-29",
+      "title": "Russell logra la pole en Qatar y Mercedes hace el 1-2",
+      "summary": "Russell fue el más rápido en los tres segmentos y quedó 0.128 s por delante de Antonelli.",
+      "body": [
+        "George Russell saldrá desde la pole en el GP de Qatar, con Kimi Antonelli a su lado en la primera fila, según los reportes de la clasificación.",
+        "Su vuelta de 1:21.695 le bastó para superar a Antonelli por 0.128 s. Se reporta que fue el más rápido en Q1, Q2 y Q3 y que hizo la pole en su primer intento de Q3.",
+        "Es su sexta pole de la temporada y la primera desde Azerbaiyán, además del primer 1-2 de Mercedes en clasificación desde Canadá, en mayo.",
+        "Lando Norris fue tercero y Oscar Piastri cuarto, formando una segunda fila de McLaren. Isack Hadjar (Red Bull) fue quinto, por delante de Max Verstappen.",
+        "Según los titulares de la jornada, Antonelli se molestó por tener que salir primero a pista en Q3 y Mercedes no accedió a su petición. No pude consultar el detalle, así que no lo desarrollo.",
+        "Lo que hay que observar: la salida. Con dos Mercedes en primera fila, la primera curva puede definir si Russell o Antonelli manda la carrera."
+      ],
+      "source": "Formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi",
+      "img": "img/noticias/russell-austria.jpg",
+      "imgCredit": "Lukas Raich · CC BY-SA 4.0 · Wikimedia Commons",
+      "imgAlt": "George Russell con el Mercedes"
+    },
+    {
+      "id": "colapinto-14-parrilla-qatar-2026",
+      "cat": "pilotos",
+      "date": "2026-11-29",
+      "title": "Colapinto largará 14.º en Qatar",
+      "summary": "El argentino de Alpine quedó fuera del top 10 por 0.532 s, según una de las tablas publicadas.",
+      "body": [
+        "Franco Colapinto saldrá 14.º en el GP de Qatar, según la parrilla publicada tras la clasificación.",
+        "Una de las tablas consultadas indica que se quedó a 0.532 s de entrar al top 10. Las fuentes no coinciden en si cayó en Q1 o en Q2, así que no lo precisamos.",
+        "El viernes Alpine había tenido problemas de frenos y interrupciones que limitaron su trabajo en pista.",
+        "Lo que hay que observar: la estrategia de neumáticos. Salir desde mitad de parrilla en Lusail permite buscar ganar posiciones con una parada distinta."
+      ],
+      "source": "RaceFans",
+      "url": "https://www.racefans.net/2026/11/28/2026-qatar-grand-prix-grid/",
+      "img": "img/noticias/colapinto-13-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Franco Colapinto con el Alpine"
+    },
+    {
+      "id": "checo-22-parrilla-qatar-2026",
+      "cat": "pilotos",
+      "date": "2026-11-29",
+      "title": "Checo y Bottas cierran la parrilla de Qatar con Cadillac",
+      "summary": "Según Yahoo Sports, Bottas saldrá 21.º y Checo Pérez 22.º; hay sanciones pendientes de confirmar.",
+      "body": [
+        "Los dos Cadillac quedaron al fondo de la parrilla en Qatar: Valtteri Bottas en el lugar 21 y Checo Pérez en el 22, según la lista de Yahoo Sports.",
+        "Checo llegaba con un castigo de cinco lugares por el choque con Câmara en Las Vegas, publicado en nuestras notas previas.",
+        "Las fuentes difieren sobre qué sanciones se aplicaron a la parrilla final, y un medio habla de dos penalizaciones. No pude confirmar la posición definitiva de Checo.",
+        "Lo que hay que observar: el ritmo de carrera de Cadillac en tandas largas y si hay safety car, que suele abrir oportunidades al fondo."
+      ],
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/f1/articles/2026-f1-qatar-qualifying-results-190023110.html",
+      "img": "img/noticias/checo-19-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Sergio Pérez con el Cadillac"
+    },
+    {
+      "id": "hadjar-supera-verstappen-quali-qatar",
+      "cat": "equipos",
+      "date": "2026-11-29",
+      "title": "Hadjar supera a Verstappen en la clasificación de Qatar",
+      "summary": "Hadjar saldrá quinto y Verstappen sexto, según la parrilla publicada.",
+      "body": [
+        "Isack Hadjar clasificó quinto y superó a su compañero Max Verstappen, que saldrá sexto, según los reportes y la lista de Yahoo Sports.",
+        "El viernes ya habían estado cerca: Hadjar fue tercero en la FP1 y sexto en la FP2, con Verstappen quinto en esa segunda práctica.",
+        "Detrás saldrá Charles Leclerc (séptimo), y Lewis Hamilton noveno, según la misma tabla.",
+        "Lo que hay que observar: si Red Bull aprovecha la salida para presionar a McLaren."
+      ],
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/f1/articles/f1-qualifying-results-full-starting-174500792.html",
+      "img": "img/noticias/verstappen-fp2-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY-SA 4.0 · Wikimedia Commons",
+      "imgAlt": "Max Verstappen con el Red Bull"
+    },
+    {
+      "id": "horarios-carrera-qatar-domingo",
+      "cat": "carrera",
+      "date": "2026-11-29",
+      "title": "Horarios de hoy: la carrera de Qatar es a las 16:00 UTC",
+      "summary": "La carrera en Lusail empieza a las 10:00 en el centro de México y a las 13:00 en Argentina.",
+      "body": [
+        "Hoy domingo 29 de noviembre se corre el GP de Qatar en Lusail. La salida es a las 16:00 UTC.",
+        "Centro de México: 10:00. Colombia, Ecuador y Perú: 11:00. Argentina: 13:00.",
+        "Russell sale desde la pole, con Antonelli segundo y Norris tercero.",
+        "Los horarios están sujetos a cambios; confirma en el programa oficial."
+      ],
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/f1/races/gp-qatar"
+    },
+    {
+      "id": "antonelli-campeon-lidera-98-puntos",
+      "cat": "carrera",
+      "date": "2026-11-22",
+      "title": "Antonelli, ya campeón, suma 402 puntos tras Las Vegas",
+      "summary": "Antonelli suma 402 y Verstappen 304 con dos fechas por disputar; Mercedes lidera constructores.",
+      "body": [
+        "Tras Las Vegas, Kimi Antonelli lidera con 402 puntos. Verstappen es segundo con 304, es decir, 98 menos.",
+        "Antonelli ya fue proclamado campeón en fechas anteriores (así lo titulamos el 19 de noviembre); las dos carreras restantes son Qatar y Abu Dhabi.",
+        "En constructores, Mercedes suma 666 puntos y Ferrari, 517, según una tabla publicada.",
+        "Lo que hay que observar: la lucha por el subcampeonato y el título de constructores."
+      ],
+      "source": "Claro Sports",
+      "url": "https://www.clarosports.com/motor/formula-1/f1-asi-queda-la-tabla-de-posiciones-de-pilotos-y-constructores-del-gran-premio-de-las-vegas-2026/",
+      "img": "img/noticias/antonelli-ventaja-84.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Kimi Antonelli celebrando"
+    },
+    {
       "id": "antonelli-domina-viernes-qatar",
       "cat": "carrera",
       "date": "2026-11-28",
