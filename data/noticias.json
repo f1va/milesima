@@ -1,120 +1,100 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-05",
   "hero": {
     "kicker": "Tema del día",
-    "title": "Antonelli gana en Qatar; Russell, frenado",
-    "summary": "Antonelli sumó su décima victoria con 31.476 s sobre Russell, que perdió la opción de ganar por restos bajo su auto.",
-    "article": "antonelli-gana-qatar-russell-escombros",
+    "title": "Norris manda en Abu Dabi; McLaren y Red Bull, empatadas",
+    "summary": "Norris lideró la P2 y la P3 en Yas Marina, y McLaren y Red Bull llegan con 456 puntos cada una a la clasificación.",
+    "article": "norris-lidera-practicas-abu-dabi-mclaren-red-bull",
     "topics": [
-      "russell-segundo-qatar-parada-lenta",
-      "piastri-tercero-qatar-2026",
-      "colapinto-13-qatar-carrera",
-      "checo-18-qatar-cierre-abu-dabi"
+      "verstappen-lider-p1-abu-dabi-mercedes-alerón",
+      "checo-ultimo-fp2-abu-dabi-cadillac",
+      "colapinto-12-fp2-abu-dabi-alpine",
+      "horarios-clasificacion-carrera-abu-dabi-2026"
     ]
   },
   "articles": [
     {
-      "id": "antonelli-gana-qatar-russell-escombros",
-      "cat": "carrera",
-      "date": "2026-12-02",
-      "title": "Antonelli gana en Qatar; Russell pierde la victoria",
-      "summary": "Kimi Antonelli logró su décima victoria del año con 31.476 s sobre Russell, que arrancó de pole y fue frenado por restos en su auto.",
+      "id": "norris-lidera-practicas-abu-dabi-mclaren-red-bull",
+      "cat": "equipos",
+      "date": "2026-12-05",
+      "title": "Norris domina en Abu Dabi y McLaren y Red Bull llegan empatadas por el tercer lugar",
+      "summary": "Norris fue el más rápido en la P2 y en la P3; McLaren y Red Bull suman 456 puntos cada una.",
       "body": [
-        "Kimi Antonelli ganó el Gran Premio de Qatar en Lusail con un tiempo de 1:23:58.209. Es su décima victoria de la temporada y suma 25 puntos más para llegar a 427, según la clasificación provisional.",
-        "George Russell, que había salido desde la pole, terminó segundo a 31.476 s. Oscar Piastri (McLaren) completó el podio, a 33.017 s del ganador.",
-        "La carrera se torció para Russell por restos de poliestireno de los carteles de la pista, que quedaron atorados bajo su Mercedes. Según lo publicado, en su parada al final de la vuelta 34 el equipo no pudo retirar todo el material y perdió un tiempo decisivo; Antonelli paró la vuelta siguiente.",
-        "Lo que hay que observar: Antonelli ya es campeón, así que el interés pasa a Abu Dabi, donde se define quién cierra el año con mejor ánimo y quién asegura el subcampeonato."
+        "Lando Norris lideró la segunda práctica del viernes en Yas Marina con 1:25.178, 0.141 s por delante de Max Verstappen (1:25.319), según Motorsport Week y Autosport.",
+        "El sábado repitió en la P3: 1:24.902, con George Russell a 0.160 s y Oscar Piastri a 1:25.104, de acuerdo con la cobertura de RacingNews365 y Crash.net. Ojo: la P3 se corre de día y suele ser poco representativa de la clasificación.",
+        "Lo que está en juego: según Sky Sports y Yahoo Sports, McLaren y Red Bull llegan igualadas con 456 puntos en la pelea por el tercer puesto del campeonato de constructores.",
+        "Lo que hay que observar: la clasificación de hoy, porque la posición de salida pesa mucho en un circuito donde adelantar es difícil."
+      ],
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp2-report-10880420/10880420/"
+    },
+    {
+      "id": "verstappen-lider-p1-abu-dabi-mercedes-alerón",
+      "cat": "tecnica",
+      "date": "2026-12-05",
+      "title": "Verstappen fue el más rápido en la P1 de Abu Dabi y Mercedes probó su ala 'macarena'",
+      "summary": "Verstappen marcó 1:26.381 en la primera práctica, por delante de Leclerc.",
+      "body": [
+        "Max Verstappen abrió el fin de semana como el más veloz de la P1 con 1:26.381, delante de Charles Leclerc, según RacingNews365.",
+        "Sky Sports destacó que Mercedes probó por primera vez un alerón trasero tipo 'macarena' en este fin de semana. No encontré detalles técnicos verificados sobre su rendimiento, así que conviene esperar datos de los propios equipos.",
+        "Lo que hay que observar: si Mercedes decide usar esa pieza en clasificación y carrera."
       ],
       "source": "Sky Sports",
-      "url": "https://www.skysports.com/f1/news/13617913/qatar-gp-kimi-antonelli-wins-after-george-russell-slowed-by-debris-and-damage-on-mercedes-car-in-lusail-race",
-      "img": "img/noticias/antonelli-ventaja-84.jpg",
-      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
-      "imgAlt": "Kimi Antonelli con Mercedes"
+      "url": "https://www.skysports.com/f1/news/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time",
+      "img": "img/noticias/verstappen-fp2-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY-SA 4.0 · Wikimedia Commons",
+      "imgAlt": "Max Verstappen con el Red Bull"
     },
     {
-      "id": "russell-segundo-qatar-parada-lenta",
+      "id": "checo-ultimo-fp2-abu-dabi-cadillac",
       "cat": "pilotos",
-      "date": "2026-12-02",
-      "title": "Russell, segundo en Qatar tras una parada que lo frenó",
-      "summary": "El piloto de Mercedes salió desde la pole, pero una parada larga con restos en el auto le costó la opción de ganar.",
+      "date": "2026-12-05",
+      "title": "Checo fue el 21.º en la P2 de Abu Dabi, a 2.652 s del líder",
+      "summary": "Según Motorsport Week, Pérez quedó último en la tabla del viernes; Bottas fue 20.º.",
       "body": [
-        "Russell lideró desde la pole, pero su carrera cambió con los restos de poliestireno que se le metieron bajo el auto. Terminó segundo, a 31.476 s de su compañero Antonelli.",
-        "Según lo publicado, hubo un VSC en la vuelta 12 por un bloque de poliestireno expuesto en la pista. Más tarde, Russell paró al final de la vuelta 34 y los mecánicos tuvieron que lidiar con el material atorado.",
-        "Sumó 18 puntos, pero perdió la posibilidad de pelear la victoria frente a Antonelli, que ganó con claridad.",
-        "Lo que hay que observar: cómo responde Russell en la última carrera del año, en un circuito donde Mercedes llega como favorito."
+        "Checo Pérez terminó la segunda práctica en el puesto 21 con Cadillac, a 2.652 s de Norris, según la tabla de Motorsport Week.",
+        "Valtteri Bottas, su compañero, fue 20.º. Este dato proviene de una sola fuente; no pude confirmarlo con una segunda tabla.",
+        "Es la última ronda del año y la primera temporada de Cadillac en la F1. Una práctica del viernes no define el ritmo de carrera, porque los equipos cargan distinta gasolina y programas de neumáticos.",
+        "Lo que hay que observar: cuánto se acerca Cadillac al pelotón en la clasificación del sábado."
       ],
-      "source": "Motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-qatar-gp-report/10879106/",
-      "img": "img/noticias/russell-austria.jpg",
-      "imgCredit": "Lukas Raich · CC BY-SA 4.0 · Wikimedia Commons",
-      "imgAlt": "George Russell"
-    },
-    {
-      "id": "piastri-tercero-qatar-2026",
-      "cat": "equipos",
-      "date": "2026-12-02",
-      "title": "Piastri sube al podio en Qatar con McLaren",
-      "summary": "Oscar Piastri fue tercero, a 33.017 s de Antonelli, detrás del 1-2 de Mercedes.",
-      "body": [
-        "Oscar Piastri completó el podio del Gran Premio de Qatar con McLaren, detrás de los dos Mercedes. Terminó a 33.017 s de Antonelli.",
-        "El resultado le da al equipo un buen cierre de fin de semana antes de la última cita del calendario en Abu Dabi.",
-        "No hay una clasificación completa verificada de las posiciones más abajo, por lo que esta nota se limita al podio confirmado por las fuentes consultadas.",
-        "Lo que hay que observar: si McLaren puede repetir el ritmo de Lusail en Yas Marina, pista de curvas lentas y largas rectas."
-      ],
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/2026-f1-qatar-grand-prix-results"
-    },
-    {
-      "id": "colapinto-13-qatar-carrera",
-      "cat": "pilotos",
-      "date": "2026-12-02",
-      "title": "Colapinto termina 13.º en Qatar y cierra el año en Abu Dabi",
-      "summary": "Franco Colapinto (Alpine) perdió puestos por el desgaste de neumáticos y una parada más lenta de lo previsto.",
-      "body": [
-        "Franco Colapinto terminó 13.º en el Gran Premio de Qatar con Alpine, según la prensa argentina. Había largado 14.º.",
-        "Según lo publicado, la degradación de las gomas y el cambio obligatorio de neumáticos en la vuelta 27 complicaron su carrera. Además, una parada más lenta de lo esperado le hizo perder tiempo y varias posiciones.",
-        "Ahora corre su última carrera de 2026 en Abu Dabi, su tercera visita a Yas Marina como piloto de F1, un circuito donde aún no ha tenido buenos resultados.",
-        "Lo que hay que observar: el ritmo de Alpine en tandas largas y la ejecución de las paradas."
-      ],
-      "source": "Misiones Online",
-      "url": "https://misionesonline.net/2026/12/01/franco-colapinto-cerrara-la-temporada-de-formula-1-este-fin-de-semana-en-abu-dhabi-dias-y-horarios/",
-      "img": "img/noticias/colapinto-13-sepang.jpg",
-      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
-      "imgAlt": "Franco Colapinto"
-    },
-    {
-      "id": "checo-18-qatar-cierre-abu-dabi",
-      "cat": "pilotos",
-      "date": "2026-12-02",
-      "title": "Checo fue 18.º en Qatar y cierra su primer año con Cadillac",
-      "summary": "Según una lista de posiciones, Pérez terminó 18.º y Bottas 19.º; Abu Dabi será la última carrera de la temporada.",
-      "body": [
-        "Checo Pérez terminó 18.º en Qatar con Cadillac y Valtteri Bottas 19.º, de acuerdo con una lista de posiciones finales citada por la prensa mexicana. No pudimos contrastar esa tabla con la clasificación oficial.",
-        "Los dos pilotos largaron al fondo de la parrilla, en los últimos lugares, así que el resultado confirma las dificultades del equipo en su temporada de debut.",
-        "Abu Dabi es la última carrera del año y la despedida de la primera campaña de Pérez con Cadillac. La carrera inicia el domingo 6 de diciembre a las 07:00, hora del centro de México.",
-        "Lo que hay que observar: si Cadillac logra acercarse al pelotón medio en una pista con muchas zonas de tracción."
-      ],
-      "source": "Infopoder",
-      "url": "https://infopoder.com/vida-cultura/deportes/gp-abu-dhabi-2026-horarios-checo-perez/",
+      "source": "Motorsport Week",
+      "url": "https://www.motorsportweek.com/2026/12/04/f1-2026-abu-dhabi-grand-prix-fp2-results/",
       "img": "img/noticias/checo-19-sepang.jpg",
       "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
       "imgAlt": "Checo Pérez con Cadillac"
     },
     {
-      "id": "horarios-gp-abu-dabi-2026",
-      "cat": "carrera",
-      "date": "2026-12-02",
-      "title": "Horarios del GP de Abu Dabi: la carrera cierra el año el domingo",
-      "summary": "Fin de semana del 4 al 6 de diciembre en Yas Marina, sin sprint y con carrera de 58 vueltas.",
+      "id": "colapinto-12-fp2-abu-dabi-alpine",
+      "cat": "pilotos",
+      "date": "2026-12-05",
+      "title": "Colapinto fue 12.º en la P2 de Abu Dabi con Alpine",
+      "summary": "El argentino aparece en el puesto 12 de la tabla de Motorsport Week del viernes.",
       "body": [
-        "El Gran Premio de Abu Dabi cierra la temporada 2026 entre el viernes 4 y el domingo 6 de diciembre en Yas Marina. El formato es tradicional, sin sprint.",
-        "Horarios (centro de México / Colombia, Ecuador y Perú / Argentina), calculados desde UTC: Práctica 1, viernes 09:30 UTC: 03:30 / 04:30 / 06:30. Práctica 2, viernes 13:00 UTC: 07:00 / 08:00 / 10:00.",
-        "Práctica 3, sábado 10:30 UTC: 04:30 / 05:30 / 07:30. Clasificación, sábado 14:00 UTC: 08:00 / 09:00 / 11:00.",
-        "Carrera, domingo 6 de diciembre, 13:00 UTC: 07:00 / 08:00 / 10:00, con 58 vueltas. En Argentina la transmisión sería por Fox Sports, Disney+ y F1 TV, según la prensa local.",
-        "Lo que hay que observar: Verstappen, último ganador aquí, y la despedida de Checo y Colapinto de la temporada."
+        "Franco Colapinto cerró la segunda práctica del GP de Abu Dabi en el 12.º lugar con Alpine, de acuerdo con Motorsport Week.",
+        "La misma tabla pone una diferencia de 1.302 s respecto a Gabriel Bortoleto, un dato que podría contener un error, por lo que no lo tomo como confirmado.",
+        "Colapinto cierra su temporada en Alpine. La clasificación del sábado dirá si el ritmo del viernes alcanza para pelear por la Q3.",
+        "Lo que hay que observar: la distancia con Gasly y con el pelotón medio."
       ],
-      "source": "Cadena 3",
-      "url": "https://www.cadena3.com/noticia/desde-el-podio/formula-1-los-horarios-para-seguir-y-apoyar-a-colapinto-en-el-gp-de-abu-dhabi_618274"
+      "source": "Motorsport Week",
+      "url": "https://www.motorsportweek.com/2026/12/04/f1-2026-abu-dhabi-grand-prix-fp2-results/",
+      "img": "img/noticias/colapinto-13-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Franco Colapinto con Alpine"
+    },
+    {
+      "id": "horarios-clasificacion-carrera-abu-dabi-2026",
+      "cat": "carrera",
+      "date": "2026-12-05",
+      "title": "Horarios de hoy y mañana en Abu Dabi: clasificación y carrera final del año",
+      "summary": "La clasificación es hoy a las 14:00 UTC y la carrera mañana a las 13:00 UTC.",
+      "body": [
+        "Clasificación, sábado 5 de diciembre, 14:00 UTC (18:00 en Yas Marina): 08:00 en el centro de México, 09:00 en Colombia, Ecuador y Perú, y 11:00 en Argentina.",
+        "Carrera, domingo 6 de diciembre, 13:00 UTC: 07:00 en el centro de México, 08:00 en Colombia, Ecuador y Perú, y 10:00 en Argentina. Son 58 vueltas según la programación publicada.",
+        "Es la última carrera de 2026. Los horarios de la carrera salen de la nota de Cadena 3; la hora de clasificación coincide con lo publicado por RacingNews365.",
+        "Lo que hay que observar: la pelea por el tercer lugar entre McLaren y Red Bull y el cierre del año de Checo y Colapinto."
+      ],
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/2026-f1-abu-dhabi-grand-prix-yas-marina-qualifying-start-time-today"
     }
   ]
 }
