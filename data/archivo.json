@@ -1,6 +1,89 @@
 {
   "articles": [
     {
+      "id": "norris-lidera-practicas-abu-dabi-mclaren-red-bull",
+      "cat": "equipos",
+      "date": "2026-12-05",
+      "title": "Norris domina en Abu Dabi y McLaren y Red Bull llegan empatadas por el tercer lugar",
+      "summary": "Norris fue el más rápido en la P2 y en la P3; McLaren y Red Bull suman 456 puntos cada una.",
+      "body": [
+        "Lando Norris lideró la segunda práctica del viernes en Yas Marina con 1:25.178, 0.141 s por delante de Max Verstappen (1:25.319), según Motorsport Week y Autosport.",
+        "El sábado repitió en la P3: 1:24.902, con George Russell a 0.160 s y Oscar Piastri a 1:25.104, de acuerdo con la cobertura de RacingNews365 y Crash.net. Ojo: la P3 se corre de día y suele ser poco representativa de la clasificación.",
+        "Lo que está en juego: según Sky Sports y Yahoo Sports, McLaren y Red Bull llegan igualadas con 456 puntos en la pelea por el tercer puesto del campeonato de constructores.",
+        "Lo que hay que observar: la clasificación de hoy, porque la posición de salida pesa mucho en un circuito donde adelantar es difícil."
+      ],
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp2-report-10880420/10880420/"
+    },
+    {
+      "id": "verstappen-lider-p1-abu-dabi-mercedes-alerón",
+      "cat": "tecnica",
+      "date": "2026-12-05",
+      "title": "Verstappen fue el más rápido en la P1 de Abu Dabi y Mercedes probó su ala 'macarena'",
+      "summary": "Verstappen marcó 1:26.381 en la primera práctica, por delante de Leclerc.",
+      "body": [
+        "Max Verstappen abrió el fin de semana como el más veloz de la P1 con 1:26.381, delante de Charles Leclerc, según RacingNews365.",
+        "Sky Sports destacó que Mercedes probó por primera vez un alerón trasero tipo 'macarena' en este fin de semana. No encontré detalles técnicos verificados sobre su rendimiento, así que conviene esperar datos de los propios equipos.",
+        "Lo que hay que observar: si Mercedes decide usar esa pieza en clasificación y carrera."
+      ],
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/f1/news/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time",
+      "img": "img/noticias/verstappen-fp2-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY-SA 4.0 · Wikimedia Commons",
+      "imgAlt": "Max Verstappen con el Red Bull"
+    },
+    {
+      "id": "checo-ultimo-fp2-abu-dabi-cadillac",
+      "cat": "pilotos",
+      "date": "2026-12-05",
+      "title": "Checo fue el 21.º en la P2 de Abu Dabi, a 2.652 s del líder",
+      "summary": "Según Motorsport Week, Pérez quedó último en la tabla del viernes; Bottas fue 20.º.",
+      "body": [
+        "Checo Pérez terminó la segunda práctica en el puesto 21 con Cadillac, a 2.652 s de Norris, según la tabla de Motorsport Week.",
+        "Valtteri Bottas, su compañero, fue 20.º. Este dato proviene de una sola fuente; no pude confirmarlo con una segunda tabla.",
+        "Es la última ronda del año y la primera temporada de Cadillac en la F1. Una práctica del viernes no define el ritmo de carrera, porque los equipos cargan distinta gasolina y programas de neumáticos.",
+        "Lo que hay que observar: cuánto se acerca Cadillac al pelotón en la clasificación del sábado."
+      ],
+      "source": "Motorsport Week",
+      "url": "https://www.motorsportweek.com/2026/12/04/f1-2026-abu-dhabi-grand-prix-fp2-results/",
+      "img": "img/noticias/checo-19-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Checo Pérez con Cadillac"
+    },
+    {
+      "id": "colapinto-12-fp2-abu-dabi-alpine",
+      "cat": "pilotos",
+      "date": "2026-12-05",
+      "title": "Colapinto fue 12.º en la P2 de Abu Dabi con Alpine",
+      "summary": "El argentino aparece en el puesto 12 de la tabla de Motorsport Week del viernes.",
+      "body": [
+        "Franco Colapinto cerró la segunda práctica del GP de Abu Dabi en el 12.º lugar con Alpine, de acuerdo con Motorsport Week.",
+        "La misma tabla pone una diferencia de 1.302 s respecto a Gabriel Bortoleto, un dato que podría contener un error, por lo que no lo tomo como confirmado.",
+        "Colapinto cierra su temporada en Alpine. La clasificación del sábado dirá si el ritmo del viernes alcanza para pelear por la Q3.",
+        "Lo que hay que observar: la distancia con Gasly y con el pelotón medio."
+      ],
+      "source": "Motorsport Week",
+      "url": "https://www.motorsportweek.com/2026/12/04/f1-2026-abu-dhabi-grand-prix-fp2-results/",
+      "img": "img/noticias/colapinto-13-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Franco Colapinto con Alpine"
+    },
+    {
+      "id": "horarios-clasificacion-carrera-abu-dabi-2026",
+      "cat": "carrera",
+      "date": "2026-12-05",
+      "title": "Horarios de hoy y mañana en Abu Dabi: clasificación y carrera final del año",
+      "summary": "La clasificación es hoy a las 14:00 UTC y la carrera mañana a las 13:00 UTC.",
+      "body": [
+        "Clasificación, sábado 5 de diciembre, 14:00 UTC (18:00 en Yas Marina): 08:00 en el centro de México, 09:00 en Colombia, Ecuador y Perú, y 11:00 en Argentina.",
+        "Carrera, domingo 6 de diciembre, 13:00 UTC: 07:00 en el centro de México, 08:00 en Colombia, Ecuador y Perú, y 10:00 en Argentina. Son 58 vueltas según la programación publicada.",
+        "Es la última carrera de 2026. Los horarios de la carrera salen de la nota de Cadena 3; la hora de clasificación coincide con lo publicado por RacingNews365.",
+        "Lo que hay que observar: la pelea por el tercer lugar entre McLaren y Red Bull y el cierre del año de Checo y Colapinto."
+      ],
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/2026-f1-abu-dhabi-grand-prix-yas-marina-qualifying-start-time-today"
+    },
+    {
       "id": "antonelli-gana-qatar-russell-escombros",
       "cat": "carrera",
       "date": "2026-12-02",
