@@ -1,6 +1,75 @@
 {
   "articles": [
     {
+      "id": "verstappen-gana-final-abu-dabi-2026",
+      "cat": "carrera",
+      "date": "2026-12-06",
+      "title": "Verstappen gana en Abu Dabi con un pase a Piastri en la penúltima vuelta",
+      "summary": "Max Verstappen cerró 2026 con su quinta victoria del año, por delante de Piastri y Antonelli.",
+      "body": [
+        "Max Verstappen ganó el Gran Premio de Abu Dabi, la última carrera de 2026. Según lo publicado, pasó a Oscar Piastri (McLaren) en la penúltima vuelta y terminó con una ventaja de 1.672 s.",
+        "Kimi Antonelli, ya campeón del mundo, subió al tercer lugar del podio. Lando Norris cruzó la meta cuarto, pero una sanción posterior lo dejó fuera de esa posición (mira la nota sobre McLaren).",
+        "Para Verstappen es la quinta victoria de la temporada, según Sky Sports. Cierra el año como subcampeón, muy lejos de Antonelli en puntos; las fuentes difieren en la cifra exacta, así que no la damos aquí.",
+        "Lo que hay que observar: cómo se repartirá la energía y el desarrollo en la pretemporada de 2027, con Red Bull y McLaren separadas por un solo punto en el Mundial de Constructores."
+      ],
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+      "img": "img/noticias/verstappen-fp2-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY-SA 4.0 · Wikimedia Commons",
+      "imgAlt": "Max Verstappen con el Red Bull"
+    },
+    {
+      "id": "norris-penalizado-mclaren-pierde-tercero-red-bull",
+      "cat": "equipos",
+      "date": "2026-12-06",
+      "title": "Sanción a Norris: McLaren pierde el tercer lugar de constructores por un punto",
+      "summary": "Cinco segundos de castigo bajaron a Norris al quinto puesto y dieron a Red Bull el tercer lugar, 485 a 484.",
+      "body": [
+        "Lando Norris cruzó la meta en cuarto lugar en Abu Dabi, pero los comisarios le aplicaron cinco segundos de penalización. Según The Race y Sky Sports, el motivo fue salirse de la pista y obtener una ventaja duradera en su duelo con George Russell.",
+        "La sanción lo bajó al quinto puesto. Con ello, McLaren terminó el Mundial de Constructores con 484 puntos y Red Bull con 485, por lo que el equipo austriaco se quedó con el tercer lugar.",
+        "ESPN calculó que la diferencia le cuesta a McLaren alrededor de 9 millones de dólares en premios, una cifra que conviene tomar como estimación del medio.",
+        "Lo que hay que observar: si McLaren y Norris apelan o aceptan el castigo, y cómo cambia el ánimo del equipo de cara a 2027."
+      ],
+      "source": "The Race",
+      "url": "https://the-race.com/formula-1/max-verstappen-wins-f1-abu-dhabi-gp-stewards-deciding-mclaren-vs-red-bull-fight"
+    },
+    {
+      "id": "antonelli-campeon-2026-cierre-temporada",
+      "cat": "pilotos",
+      "date": "2026-12-07",
+      "title": "Antonelli cierra 2026 como campeón y con podio en Abu Dabi",
+      "summary": "El piloto de Mercedes ya había asegurado el título en México y terminó el año subiendo al podio.",
+      "body": [
+        "Kimi Antonelli llegó a Abu Dabi con el campeonato ya decidido. Según Motorsport, lo aseguró en el Gran Premio de México, con cuatro carreras por disputarse.",
+        "En el cierre de temporada terminó tercero, detrás de Verstappen y Piastri. Una semana antes había ganado en Qatar, donde su compañero George Russell salía desde la pole.",
+        "Es el título del piloto italiano de Mercedes en su segunda temporada completa en la F1. El margen final sobre Verstappen se reporta entre 99 y 101 puntos según el medio, así que no damos un número único.",
+        "Lo que hay que observar: cómo manejará Mercedes la convivencia entre Antonelli y Russell en 2027."
+      ],
+      "source": "Motorsport.com",
+      "url": "https://es.motorsport.com/f1/news/siete-momentos-definieron-titulo-antonelli/10871056/",
+      "img": "img/noticias/antonelli-ventaja-84.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Kimi Antonelli con Mercedes"
+    },
+    {
+      "id": "checo-perez-cierra-primera-temporada-cadillac",
+      "cat": "pilotos",
+      "date": "2026-12-07",
+      "title": "Checo cierra su primer año con Cadillac sin resultado verificado en Abu Dabi",
+      "summary": "Pérez llegaba a Yas Marina buscando sus primeros puntos de 2026; su resultado final no se pudo confirmar.",
+      "body": [
+        "Checo Pérez afrontó la última carrera del año con la meta de evitar terminar su primera temporada con Cadillac sin puntos, según una previa de ABC Noticias del 2 de diciembre.",
+        "Antes de Abu Dabi, su último resultado confirmado fue el decimoctavo lugar en Qatar. En la P2 de Yas Marina había sido 21.º, a 2.652 s del líder.",
+        "Al momento de redactar esta nota no pudimos verificar en una fuente confiable su posición en la carrera, así que preferimos no darla.",
+        "Lo que hay que observar: el balance del primer año de Cadillac y qué mejoras anuncie el equipo para 2027."
+      ],
+      "source": "ABC Noticias",
+      "url": "https://abcnoticias.mx/deportes/2026/12/2/gp-de-abu-dhabi-la-ultima-oportunidad-de-checo-perez-para-evitar-un-cierre-sin-puntos-297337.html",
+      "img": "img/noticias/checo-19-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Checo Pérez con Cadillac"
+    },
+    {
       "id": "norris-lidera-practicas-abu-dabi-mclaren-red-bull",
       "cat": "equipos",
       "date": "2026-12-05",
