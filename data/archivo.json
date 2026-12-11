@@ -1,6 +1,92 @@
 {
   "articles": [
     {
+      "id": "hadjar-lidera-test-abu-dabi-2026",
+      "cat": "carrera",
+      "date": "2026-12-10",
+      "title": "Hadjar manda en el test de Abu Dabi; Norris queda a 0.582 s",
+      "summary": "El piloto de Red Bull firmó 1:24.870 con el compuesto C5 en la jornada del martes 8 de diciembre.",
+      "body": [
+        "El test posterior al cierre de temporada se corrió el martes 8 de diciembre en Yas Marina. Según lo publicado, Isack Hadjar (Red Bull) marcó el mejor tiempo del día: 1:24.870 con el neumático C5.",
+        "Lando Norris (McLaren) fue segundo, a 0.582 s. Frederik Vesti, reserva de Mercedes, fue tercero y el más rápido de los jóvenes.",
+        "Kimi Antonelli, el campeón de 2026, acumuló 24 vueltas con un solo compuesto de 2027, el C3, la mayor tanda registrada según los reportes.",
+        "Ojo: en estas jornadas los tiempos dicen poco, porque cada equipo corre programas distintos con cargas de combustible que no se publican.",
+        "Lo que hay que observar: qué conclusiones sacan los equipos de los datos antes de que empiece 2027."
+      ],
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/f1/news/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues"
+    },
+    {
+      "id": "pirelli-neumaticos-2027-test-abu-dabi-kilometros",
+      "cat": "tecnica",
+      "date": "2026-12-10",
+      "title": "Pirelli probó sus neumáticos 2027: 14,570 km en un día",
+      "summary": "Los once equipos dieron 2,759 vueltas en Abu Dabi; la homologación está prevista para el 15 de diciembre.",
+      "body": [
+        "Pirelli informó que los equipos completaron 2,759 vueltas, equivalentes a 14,570 km, en el test de Abu Dabi con los neumáticos de 2027.",
+        "Oscar Piastri fue el más rápido con el compuesto C6, con 1:25.568 según Tyrepress. El calor de la pista limitó el potencial de ese compuesto.",
+        "El reglamento del test pedía que cada equipo usara un coche con neumáticos prototipo de 2027 y otro con un piloto novato.",
+        "Según lo publicado, la homologación de los neumáticos será el 15 de diciembre y volverán a pista en la pretemporada de Bahréin, del 24 al 27 de febrero.",
+        "Lo que hay que observar: si Pirelli ajusta los compuestos más blandos tras los datos de temperatura."
+      ],
+      "source": "Tyrepress",
+      "url": "https://www.tyrepress.com/2026/12/pirelli-completes-14570km-in-abu-dhabi-test-of-2027-f1-tyres/"
+    },
+    {
+      "id": "ferrari-problemas-motor-test-abu-dabi-hamilton-leclerc",
+      "cat": "equipos",
+      "date": "2026-12-10",
+      "title": "Ferrari cierra el año con problemas de motor en el test",
+      "summary": "Hamilton y Leclerc tuvieron poca pista por fallas en la unidad de potencia, según Sky Sports.",
+      "body": [
+        "Ferrari tuvo una jornada complicada en Abu Dabi. Los reportes señalan problemas en la unidad de potencia que limitaron el programa de Lewis Hamilton y Charles Leclerc.",
+        "Leclerc pasó buena parte de la mañana en el garaje, según lo publicado.",
+        "No encontramos una explicación oficial del equipo sobre la causa, así que no la damos por confirmada.",
+        "Lo que hay que observar: si Ferrari detalla el origen de la falla y cómo afecta el desarrollo de su motor para 2027."
+      ],
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/f1/news/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues",
+      "img": "img/noticias/hamilton-quali-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY-SA 4.0 · Wikimedia Commons",
+      "imgAlt": "Lewis Hamilton con el Ferrari"
+    },
+    {
+      "id": "colapinto-cierra-temporada-alpine-balance",
+      "cat": "pilotos",
+      "date": "2026-12-07",
+      "title": "Colapinto termina el año 12.º en el campeonato, con un sexto lugar en Las Vegas",
+      "summary": "Tras Qatar, el argentino sumaba 35 puntos; el resultado de Abu Dabi no pudo confirmarse.",
+      "body": [
+        "Franco Colapinto llegó a la última fecha como duodécimo del campeonato con 35 puntos, según lo publicado tras el Gran Premio de Qatar.",
+        "Su mejor resultado reciente fue el sexto lugar en Las Vegas, con el que igualó su mejor posición en la F1. En la P2 de Abu Dabi había sido 12.º con Alpine.",
+        "No pudimos confirmar en una fuente fiable su posición en la carrera de Abu Dabi ni la tabla final, por lo que la cifra de 35 puntos es la de antes de esa fecha.",
+        "Lo que hay que observar: el desarrollo de Alpine en el invierno y si Colapinto mantiene la regularidad en 2027."
+      ],
+      "source": "Diario del Sur",
+      "url": "https://www.diariodelsur.com.co/noticias/franco-colapinto-y-lo-que-fue-su-carrera-en-qatar-2026",
+      "img": "img/noticias/colapinto-13-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Franco Colapinto con Alpine"
+    },
+    {
+      "id": "parrilla-2027-alonso-sainz-hamilton-asientos-libres",
+      "cat": "pilotos",
+      "date": "2026-12-07",
+      "title": "Parrilla 2027: Alonso sigue en Aston Martin y quedan asientos por definir",
+      "summary": "Alonso y Stroll continúan; Sainz y Albon en Williams y Hamilton con Leclerc en Ferrari, según GPFans y The Race.",
+      "body": [
+        "Fernando Alonso confirmó que seguirá en Aston Martin en 2027, según GPFans. Lance Stroll también continúa en el equipo.",
+        "The Race lista a Carlos Sainz y Alex Albon en Williams, y a Lewis Hamilton junto a Charles Leclerc en Ferrari. No hallamos un comunicado oficial reciente sobre Hamilton, así que tómalo como lo publicado.",
+        "GPFans señala que Haas y Racing Bulls todavía tenían dos asientos por confirmar cada uno en su último recuento.",
+        "Lo que hay que observar: los anuncios de Haas y Racing Bulls, y las fechas de pretemporada 2027, que no pudimos confirmar."
+      ],
+      "source": "GPFans",
+      "url": "https://www.gpfans.com/en/f1-news/1090859/fernando-alonso-confirms-f1-future-aston-martin-major-announcement-lance-stroll-2027/",
+      "img": "img/noticias/alonso-sainz-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Alonso y Sainz"
+    },
+    {
       "id": "verstappen-gana-final-abu-dabi-2026",
       "cat": "carrera",
       "date": "2026-12-06",

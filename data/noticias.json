@@ -1,67 +1,105 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "hero": {
     "kicker": "Tema del día",
-    "title": "Hadjar manda en el test de Abu Dabi",
-    "summary": "Con 1:24.870 sobre el C5, el piloto de Red Bull superó a Norris por 0.582 s; Ferrari sufrió fallas de motor.",
-    "article": "hadjar-lidera-test-abu-dabi-2026",
+    "title": "La FIA aprueba los V8 para 2030",
+    "summary": "El motor de 2,1 litros turbo volverá a la F1, con combustible sostenible y unos 100 kW eléctricos, según EFE.",
+    "article": "fia-aprueba-v8-2030-superlicencia-rally",
     "topics": [
-      "pirelli-neumaticos-2027-test-abu-dabi-kilometros",
-      "ferrari-problemas-motor-test-abu-dabi-hamilton-leclerc",
-      "cadillac-test-abu-dabi-drugovich-zhou-sin-herta",
-      "colapinto-cierra-temporada-alpine-balance"
+      "mclaren-peticion-revision-penalizacion-norris-abu-dabi",
+      "antonelli-recibe-trofeo-gala-fia-shanghai",
+      "parrilla-2027-completa-bearman-haas-colapinto-gasly",
+      "antonelli-superlicencia-2027-costo-mas-alto"
     ]
   },
   "articles": [
     {
-      "id": "hadjar-lidera-test-abu-dabi-2026",
-      "cat": "carrera",
-      "date": "2026-12-10",
-      "title": "Hadjar manda en el test de Abu Dabi; Norris queda a 0.582 s",
-      "summary": "El piloto de Red Bull firmó 1:24.870 con el compuesto C5 en la jornada del martes 8 de diciembre.",
-      "body": [
-        "El test posterior al cierre de temporada se corrió el martes 8 de diciembre en Yas Marina. Según lo publicado, Isack Hadjar (Red Bull) marcó el mejor tiempo del día: 1:24.870 con el neumático C5.",
-        "Lando Norris (McLaren) fue segundo, a 0.582 s. Frederik Vesti, reserva de Mercedes, fue tercero y el más rápido de los jóvenes.",
-        "Kimi Antonelli, el campeón de 2026, acumuló 24 vueltas con un solo compuesto de 2027, el C3, la mayor tanda registrada según los reportes.",
-        "Ojo: en estas jornadas los tiempos dicen poco, porque cada equipo corre programas distintos con cargas de combustible que no se publican.",
-        "Lo que hay que observar: qué conclusiones sacan los equipos de los datos antes de que empiece 2027."
-      ],
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/f1/news/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues"
-    },
-    {
-      "id": "pirelli-neumaticos-2027-test-abu-dabi-kilometros",
+      "id": "fia-aprueba-v8-2030-superlicencia-rally",
       "cat": "tecnica",
-      "date": "2026-12-10",
-      "title": "Pirelli probó sus neumáticos 2027: 14,570 km en un día",
-      "summary": "Los once equipos dieron 2,759 vueltas en Abu Dabi; la homologación está prevista para el 15 de diciembre.",
+      "date": "2026-12-11",
+      "title": "La FIA confirma los V8 para 2030 y crea una superlicencia para pilotos de rally",
+      "summary": "El Consejo Mundial reunido en Shanghái aprobó el motor de 2,1 litros turbo, según EFE.",
       "body": [
-        "Pirelli informó que los equipos completaron 2,759 vueltas, equivalentes a 14,570 km, en el test de Abu Dabi con los neumáticos de 2027.",
-        "Oscar Piastri fue el más rápido con el compuesto C6, con 1:25.568 según Tyrepress. El calor de la pista limitó el potencial de ese compuesto.",
-        "El reglamento del test pedía que cada equipo usara un coche con neumáticos prototipo de 2027 y otro con un piloto novato.",
-        "Según lo publicado, la homologación de los neumáticos será el 15 de diciembre y volverán a pista en la pretemporada de Bahréin, del 24 al 27 de febrero.",
-        "Lo que hay que observar: si Pirelli ajusta los compuestos más blandos tras los datos de temperatura."
+        "Según la agencia EFE, la FIA aprobó en su última reunión del año, en Shanghái, el regreso de los motores V8 a la F1 a partir de 2030. Serán unidades de 2,1 litros con turbo y combustible sostenible.",
+        "El reporte indica una masa mínima de unos 150 kilos, alrededor de 100 kW de potencia eléctrica y otros 100 kW disponibles en un modo de adelantamiento.",
+        "También se creó una superlicencia específica para pilotos de Rally1 del WRC desde 2027.",
+        "El reglamento técnico definitivo llegaría al Consejo Mundial en junio de 2027, según lo publicado. Algunos detalles, como el tope de costos de la unidad de potencia, seguían por definirse en el acuerdo previo de noviembre.",
+        "Lo que hay que observar: el texto final de junio y cómo reaccionan los fabricantes actuales."
       ],
-      "source": "Tyrepress",
-      "url": "https://www.tyrepress.com/2026/12/pirelli-completes-14570km-in-abu-dhabi-test-of-2027-f1-tyres/"
+      "source": "Infobae (EFE)",
+      "url": "https://infobae.com/america/agencias/2026/12/10/los-v8-vuelven-a-la-formula-1-a-partir-de-2030-y-se-introduce-la-superlicencia-de-rally"
     },
     {
-      "id": "ferrari-problemas-motor-test-abu-dabi-hamilton-leclerc",
-      "cat": "equipos",
-      "date": "2026-12-10",
-      "title": "Ferrari cierra el año con problemas de motor en el test",
-      "summary": "Hamilton y Leclerc tuvieron poca pista por fallas en la unidad de potencia, según Sky Sports.",
+      "id": "mclaren-peticion-revision-penalizacion-norris-abu-dabi",
+      "cat": "carrera",
+      "date": "2026-12-11",
+      "title": "McLaren pide revisar la sanción de Norris en Abu Dabi",
+      "summary": "La petición se presentó el 8 de diciembre; revertir una sanción así es muy poco común.",
       "body": [
-        "Ferrari tuvo una jornada complicada en Abu Dabi. Los reportes señalan problemas en la unidad de potencia que limitaron el programa de Lewis Hamilton y Charles Leclerc.",
-        "Leclerc pasó buena parte de la mañana en el garaje, según lo publicado.",
-        "No encontramos una explicación oficial del equipo sobre la causa, así que no la damos por confirmada.",
-        "Lo que hay que observar: si Ferrari detalla el origen de la falla y cómo afecta el desarrollo de su motor para 2027."
+        "McLaren presentó el 8 de diciembre una petición de revisión ante los comisarios por la sanción de cinco segundos a Lando Norris en Abu Dabi, según Formula1.com.",
+        "La penalización lo dejó sin el tercer lugar y, según lo publicado, McLaren cayó al cuarto puesto de constructores, detrás de Red Bull. Los reportes hablan de al menos 10 millones de dólares en ingresos en juego.",
+        "La petición se basa en el Artículo 14 del Código Deportivo Internacional. Los comisarios han dicho que el listón es 'extremadamente alto': hace falta evidencia nueva, significativa y relevante que no existiera al decidir.",
+        "Peticiones anteriores de McLaren, Aston Martin y Ferrari fueron rechazadas. No encontramos una decisión sobre este caso al cierre de esta nota.",
+        "Lo que hay que observar: si los comisarios aceptan siquiera abrir la revisión."
       ],
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/f1/news/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues",
-      "img": "img/noticias/hamilton-quali-sepang.jpg",
-      "imgCredit": "Liauzh · CC BY-SA 4.0 · Wikimedia Commons",
-      "imgAlt": "Lewis Hamilton con el Ferrari"
+      "source": "Formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK"
+    },
+    {
+      "id": "antonelli-recibe-trofeo-gala-fia-shanghai",
+      "cat": "pilotos",
+      "date": "2026-12-11",
+      "title": "Antonelli recibirá su trofeo de campeón en la gala de la FIA en Shanghái",
+      "summary": "La ceremonia es este sábado 12 de diciembre; el italiano no lo recibió al ganar el título en la Ciudad de México.",
+      "body": [
+        "Kimi Antonelli, campeón de 2026, recibirá el trofeo en la gala de premiación de la FIA en Shanghái, este sábado 12 de diciembre, según Crash.net.",
+        "No lo tuvo en mano al coronarse en la Ciudad de México porque el trofeo se entrega en esa ceremonia anual. Es la primera vez que China la organiza, de acuerdo con la FIA.",
+        "Después del evento, el trofeo iría a la fábrica de Mercedes en Brackley para exhibirse de forma temporal; la FIA lo recupera para el campeón siguiente.",
+        "Max Verstappen y George Russell también estarían presentes, según lo publicado. No encontramos el horario de la gala.",
+        "Lo que hay que observar: los premios del resto de categorías y los discursos de los campeones."
+      ],
+      "source": "Crash.net",
+      "url": "https://www.crash.net/f1/news/1112230/1/when-will-kimi-antonelli-get-his-hands-f1-championship-trophy",
+      "img": "img/noticias/antonelli-ventaja-84.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Kimi Antonelli con Mercedes"
+    },
+    {
+      "id": "antonelli-superlicencia-2027-costo-mas-alto",
+      "cat": "pilotos",
+      "date": "2026-12-11",
+      "title": "Antonelli pagará 1.1 millones de euros por su superlicencia 2027",
+      "summary": "Es la cuota más alta de la parrilla; la suma de los 22 pilotos ronda los 6.5 millones.",
+      "body": [
+        "La superlicencia de Antonelli para 2027 costaría 1,109,570 euros, la más cara de la parrilla, según Azernews y PlanetF1.",
+        "La cuota combina un monto fijo de 12,300 euros y 2,482.5 euros por cada punto del campeonato anterior. Con 442 puntos, el cálculo de Autonocion da 1,109,565 euros, cinco menos que la cifra publicada; no pudimos aclarar la diferencia.",
+        "Entre los 22 pilotos se pagarían unos 6.5 millones de euros, según lo publicado. Los equipos suelen cubrir ese costo.",
+        "Lo que hay que observar: si la FIA ajusta la fórmula para 2028."
+      ],
+      "source": "PlanetF1",
+      "url": "https://www.planetf1.com/news/kimi-antonelli-handed-huge-bill-as-f1-2027-fia-super-licence-costs-revealed",
+      "img": "img/noticias/antonelli-ventaja-84.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Kimi Antonelli con Mercedes"
+    },
+    {
+      "id": "parrilla-2027-completa-bearman-haas-colapinto-gasly",
+      "cat": "equipos",
+      "date": "2026-12-11",
+      "title": "Parrilla 2027 completa: Bearman sigue en Haas y Colapinto con Gasly",
+      "summary": "Los 22 asientos ya tienen dueño; Haas es el único equipo que cambia su dupla, según Formula1.com.",
+      "body": [
+        "Con la renovación de Oliver Bearman en Haas, los 22 asientos de 2027 quedaron ocupados, según el recuento de Formula1.com.",
+        "Racing Bulls mantiene a Liam Lawson y Arvid Lindblad en lugar de dar el lugar al novato Nikola Tsolov. Red Bull sigue con Verstappen e Isack Hadjar, y Antonelli continúa en Mercedes.",
+        "Franco Colapinto seguirá en Alpine junto a Pierre Gasly, como se anunció a fines de agosto. Carlos Sainz y Alex Albon continúan en Williams.",
+        "Según el reporte, Haas es el único equipo que presentará una dupla distinta a la de 2026.",
+        "Lo que hay que observar: la pretemporada de Bahréin, del 24 al 27 de febrero, será el primer examen de estas parejas."
+      ],
+      "source": "Formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+      "img": "img/noticias/colapinto-13-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Franco Colapinto con Alpine"
     },
     {
       "id": "cadillac-test-abu-dabi-drugovich-zhou-sin-herta",
@@ -93,42 +131,6 @@
       ],
       "source": "Formula1.com",
       "url": "https://www.formula1.com/en/latest/article/formula-1-reveals-calendar-for-2027-season-with-10-sprint-events.5J8ePLyjRuMyWEIDNUKgY4"
-    },
-    {
-      "id": "colapinto-cierra-temporada-alpine-balance",
-      "cat": "pilotos",
-      "date": "2026-12-07",
-      "title": "Colapinto termina el año 12.º en el campeonato, con un sexto lugar en Las Vegas",
-      "summary": "Tras Qatar, el argentino sumaba 35 puntos; el resultado de Abu Dabi no pudo confirmarse.",
-      "body": [
-        "Franco Colapinto llegó a la última fecha como duodécimo del campeonato con 35 puntos, según lo publicado tras el Gran Premio de Qatar.",
-        "Su mejor resultado reciente fue el sexto lugar en Las Vegas, con el que igualó su mejor posición en la F1. En la P2 de Abu Dabi había sido 12.º con Alpine.",
-        "No pudimos confirmar en una fuente fiable su posición en la carrera de Abu Dabi ni la tabla final, por lo que la cifra de 35 puntos es la de antes de esa fecha.",
-        "Lo que hay que observar: el desarrollo de Alpine en el invierno y si Colapinto mantiene la regularidad en 2027."
-      ],
-      "source": "Diario del Sur",
-      "url": "https://www.diariodelsur.com.co/noticias/franco-colapinto-y-lo-que-fue-su-carrera-en-qatar-2026",
-      "img": "img/noticias/colapinto-13-sepang.jpg",
-      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
-      "imgAlt": "Franco Colapinto con Alpine"
-    },
-    {
-      "id": "parrilla-2027-alonso-sainz-hamilton-asientos-libres",
-      "cat": "pilotos",
-      "date": "2026-12-07",
-      "title": "Parrilla 2027: Alonso sigue en Aston Martin y quedan asientos por definir",
-      "summary": "Alonso y Stroll continúan; Sainz y Albon en Williams y Hamilton con Leclerc en Ferrari, según GPFans y The Race.",
-      "body": [
-        "Fernando Alonso confirmó que seguirá en Aston Martin en 2027, según GPFans. Lance Stroll también continúa en el equipo.",
-        "The Race lista a Carlos Sainz y Alex Albon en Williams, y a Lewis Hamilton junto a Charles Leclerc en Ferrari. No hallamos un comunicado oficial reciente sobre Hamilton, así que tómalo como lo publicado.",
-        "GPFans señala que Haas y Racing Bulls todavía tenían dos asientos por confirmar cada uno en su último recuento.",
-        "Lo que hay que observar: los anuncios de Haas y Racing Bulls, y las fechas de pretemporada 2027, que no pudimos confirmar."
-      ],
-      "source": "GPFans",
-      "url": "https://www.gpfans.com/en/f1-news/1090859/fernando-alonso-confirms-f1-future-aston-martin-major-announcement-lance-stroll-2027/",
-      "img": "img/noticias/alonso-sainz-sepang.jpg",
-      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
-      "imgAlt": "Alonso y Sainz"
     }
   ]
 }
