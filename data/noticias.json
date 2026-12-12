@@ -1,86 +1,86 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "hero": {
     "kicker": "Tema del día",
-    "title": "La FIA aprueba los V8 para 2030",
-    "summary": "El motor de 2,1 litros turbo volverá a la F1, con combustible sostenible y unos 100 kW eléctricos, según EFE.",
-    "article": "fia-aprueba-v8-2030-superlicencia-rally",
+    "title": "Los comisarios rechazan la revisión de McLaren",
+    "summary": "La sanción de cinco segundos a Norris en Abu Dabi sigue firme y Red Bull conserva el tercer puesto de constructores.",
+    "article": "stewards-rechazan-revision-mclaren-norris-abu-dabi",
     "topics": [
-      "mclaren-peticion-revision-penalizacion-norris-abu-dabi",
-      "antonelli-recibe-trofeo-gala-fia-shanghai",
-      "parrilla-2027-completa-bearman-haas-colapinto-gasly",
-      "antonelli-superlicencia-2027-costo-mas-alto"
+      "colapinto-test-pirelli-abu-dabi-117-vueltas",
+      "cadillac-checo-bottas-pareja-2027-reservas-pendientes",
+      "pretemporada-2027-bahrein-24-27-febrero-primera-carrera-12-14-marzo",
+      "parrilla-2027-completa-bearman-haas-colapinto-gasly"
     ]
   },
   "articles": [
     {
-      "id": "fia-aprueba-v8-2030-superlicencia-rally",
-      "cat": "tecnica",
-      "date": "2026-12-11",
-      "title": "La FIA confirma los V8 para 2030 y crea una superlicencia para pilotos de rally",
-      "summary": "El Consejo Mundial reunido en Shanghái aprobó el motor de 2,1 litros turbo, según EFE.",
-      "body": [
-        "Según la agencia EFE, la FIA aprobó en su última reunión del año, en Shanghái, el regreso de los motores V8 a la F1 a partir de 2030. Serán unidades de 2,1 litros con turbo y combustible sostenible.",
-        "El reporte indica una masa mínima de unos 150 kilos, alrededor de 100 kW de potencia eléctrica y otros 100 kW disponibles en un modo de adelantamiento.",
-        "También se creó una superlicencia específica para pilotos de Rally1 del WRC desde 2027.",
-        "El reglamento técnico definitivo llegaría al Consejo Mundial en junio de 2027, según lo publicado. Algunos detalles, como el tope de costos de la unidad de potencia, seguían por definirse en el acuerdo previo de noviembre.",
-        "Lo que hay que observar: el texto final de junio y cómo reaccionan los fabricantes actuales."
-      ],
-      "source": "Infobae (EFE)",
-      "url": "https://infobae.com/america/agencias/2026/12/10/los-v8-vuelven-a-la-formula-1-a-partir-de-2030-y-se-introduce-la-superlicencia-de-rally"
-    },
-    {
-      "id": "mclaren-peticion-revision-penalizacion-norris-abu-dabi",
+      "id": "stewards-rechazan-revision-mclaren-norris-abu-dabi",
       "cat": "carrera",
-      "date": "2026-12-11",
-      "title": "McLaren pide revisar la sanción de Norris en Abu Dabi",
-      "summary": "La petición se presentó el 8 de diciembre; revertir una sanción así es muy poco común.",
+      "date": "2026-12-12",
+      "title": "Los comisarios rechazan la revisión de McLaren y la sanción a Norris se mantiene",
+      "summary": "La petición no superó el umbral exigido, así que Red Bull conserva el tercer lugar de constructores.",
       "body": [
-        "McLaren presentó el 8 de diciembre una petición de revisión ante los comisarios por la sanción de cinco segundos a Lando Norris en Abu Dabi, según Formula1.com.",
-        "La penalización lo dejó sin el tercer lugar y, según lo publicado, McLaren cayó al cuarto puesto de constructores, detrás de Red Bull. Los reportes hablan de al menos 10 millones de dólares en ingresos en juego.",
-        "La petición se basa en el Artículo 14 del Código Deportivo Internacional. Los comisarios han dicho que el listón es 'extremadamente alto': hace falta evidencia nueva, significativa y relevante que no existiera al decidir.",
-        "Peticiones anteriores de McLaren, Aston Martin y Ferrari fueron rechazadas. No encontramos una decisión sobre este caso al cierre de esta nota.",
-        "Lo que hay que observar: si los comisarios aceptan siquiera abrir la revisión."
+        "Los comisarios del GP de Abu Dabi descartaron la petición de derecho de revisión que McLaren presentó contra los cinco segundos de sanción a Lando Norris. La penalización se impuso por salirse de pista y obtener una ventaja duradera frente a George Russell.",
+        "McLaren basaba su caso en las imágenes de la cámara de 360 grados del coche de Norris. Según lo publicado, los comisarios concluyeron que ese material no aportaba una perspectiva adicional sobre las posiciones relativas de los coches y que no alcanzaba el listón necesario para reabrir el caso.",
+        "El efecto es económico y deportivo: con la sanción firme, McLaren termina cuarto en el campeonato de constructores y Red Bull se queda con el tercero. Un medio estimó que la diferencia le cuesta al equipo al menos 10 millones de dólares en premios.",
+        "Lo que hay que observar: si McLaren decide llevar el asunto más lejos o lo da por cerrado, y cómo cambia el criterio de la FIA para los derechos de revisión de cara a 2027."
       ],
       "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK"
+      "url": "https://formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD"
     },
     {
-      "id": "antonelli-recibe-trofeo-gala-fia-shanghai",
+      "id": "colapinto-test-pirelli-abu-dabi-117-vueltas",
       "cat": "pilotos",
-      "date": "2026-12-11",
-      "title": "Antonelli recibirá su trofeo de campeón en la gala de la FIA en Shanghái",
-      "summary": "La ceremonia es este sábado 12 de diciembre; el italiano no lo recibió al ganar el título en la Ciudad de México.",
+      "date": "2026-12-12",
+      "title": "Colapinto cerró el año con 117 vueltas en el test de Pirelli en Abu Dabi",
+      "summary": "El argentino trabajó con Alpine en neumáticos para 2027 y fue décimo en la tabla del martes.",
       "body": [
-        "Kimi Antonelli, campeón de 2026, recibirá el trofeo en la gala de premiación de la FIA en Shanghái, este sábado 12 de diciembre, según Crash.net.",
-        "No lo tuvo en mano al coronarse en la Ciudad de México porque el trofeo se entrega en esa ceremonia anual. Es la primera vez que China la organiza, de acuerdo con la FIA.",
-        "Después del evento, el trofeo iría a la fábrica de Mercedes en Brackley para exhibirse de forma temporal; la FIA lo recupera para el campeón siguiente.",
-        "Max Verstappen y George Russell también estarían presentes, según lo publicado. No encontramos el horario de la gala.",
-        "Lo que hay que observar: los premios del resto de categorías y los discursos de los campeones."
+        "Franco Colapinto participó en la jornada de pruebas de Pirelli del martes 8 de diciembre en Yas Marina, la última actividad en pista del año. Según lo publicado, completó 117 vueltas con Alpine.",
+        "Medios argentinos lo ubicaron décimo en la clasificación del día, a 1.391 segundos del mejor tiempo, que marcó Isack Hadjar con Red Bull. En un test de neumáticos, el cronómetro importa poco: lo valioso es el volumen de datos.",
+        "Alpine lo eligió para recoger información útil para 2027. Colapinto ya tiene confirmado su asiento junto a Pierre Gasly y analizó los datos en el simulador de la fábrica antes de volver a casa.",
+        "No se publicaron conclusiones técnicas concretas del programa, así que esa parte sigue sin verificarse.",
+        "Lo que hay que observar: cómo se traducen esos datos en el rendimiento del Alpine en la pretemporada de febrero."
       ],
-      "source": "Crash.net",
-      "url": "https://www.crash.net/f1/news/1112230/1/when-will-kimi-antonelli-get-his-hands-f1-championship-trophy",
-      "img": "img/noticias/antonelli-ventaja-84.jpg",
+      "source": "Perfil (442)",
+      "url": "https://442.perfil.com/noticias/automovilismo/por-que-el-trabajo-de-colapinto-en-los-test-de-pirelli-en-abu-dhabi-fue-clave-para-el-proyecto-2027-de-alpine.phtml",
+      "img": "img/noticias/colapinto-13-sepang.jpg",
       "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
-      "imgAlt": "Kimi Antonelli con Mercedes"
+      "imgAlt": "Franco Colapinto en pista"
     },
     {
-      "id": "antonelli-superlicencia-2027-costo-mas-alto",
-      "cat": "pilotos",
-      "date": "2026-12-11",
-      "title": "Antonelli pagará 1.1 millones de euros por su superlicencia 2027",
-      "summary": "Es la cuota más alta de la parrilla; la suma de los 22 pilotos ronda los 6.5 millones.",
+      "id": "cadillac-checo-bottas-pareja-2027-reservas-pendientes",
+      "cat": "equipos",
+      "date": "2026-12-12",
+      "title": "Cadillac ya tiene pareja para 2027: Checo y Bottas, con reserva por definir",
+      "summary": "El equipo confirmó a Valtteri Bottas el 18 de noviembre y dejó fuera a Colton Herta.",
       "body": [
-        "La superlicencia de Antonelli para 2027 costaría 1,109,570 euros, la más cara de la parrilla, según Azernews y PlanetF1.",
-        "La cuota combina un monto fijo de 12,300 euros y 2,482.5 euros por cada punto del campeonato anterior. Con 442 puntos, el cálculo de Autonocion da 1,109,565 euros, cinco menos que la cifra publicada; no pudimos aclarar la diferencia.",
-        "Entre los 22 pilotos se pagarían unos 6.5 millones de euros, según lo publicado. Los equipos suelen cubrir ese costo.",
-        "Lo que hay que observar: si la FIA ajusta la fórmula para 2028."
+        "Cadillac anunció el 18 de noviembre que Valtteri Bottas seguirá en 2027 como compañero de Sergio Pérez. Con ello, el equipo mantiene la misma dupla de su primera temporada.",
+        "Colton Herta, visto durante meses como candidato al segundo asiento, no debutará en la F1 el próximo año, según lo publicado. El equipo indicó que los puestos de piloto de reserva y de pruebas se cubrirán más adelante.",
+        "En octubre, Cadillac comunicó además una extensión multianual para Pérez; motor.es la sitúa hasta 2029, dato que otras fuentes no detallan.",
+        "Cadillac no sumó puntos en su año de debut. Pérez pidió públicamente cambios internos para mejorar en 2027.",
+        "Lo que hay que observar: quién ocupará la reserva y cuánto avanza el coche en la pretemporada de Baréin."
       ],
-      "source": "PlanetF1",
-      "url": "https://www.planetf1.com/news/kimi-antonelli-handed-huge-bill-as-f1-2027-fia-super-licence-costs-revealed",
-      "img": "img/noticias/antonelli-ventaja-84.jpg",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/cadillac-completes-f1-2027-driver-pairing/10875162/",
+      "img": "img/noticias/checo-19-sepang.jpg",
       "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
-      "imgAlt": "Kimi Antonelli con Mercedes"
+      "imgAlt": "Sergio Pérez en pista"
+    },
+    {
+      "id": "pretemporada-2027-bahrein-24-27-febrero-primera-carrera-12-14-marzo",
+      "cat": "carrera",
+      "date": "2026-12-12",
+      "title": "Pretemporada 2027: test en Baréin del 24 al 27 de febrero",
+      "summary": "Las únicas pruebas oficiales preceden al GP de Baréin, con sprint, del 12 al 14 de marzo.",
+      "body": [
+        "No hay Gran Premio este fin de semana ni el próximo: la F1 está en receso. Lo siguiente en pista serán las pruebas oficiales de pretemporada en el circuito de Baréin, del 24 al 27 de febrero de 2027.",
+        "La temporada arrancará con el GP de Baréin, con formato sprint, del 12 al 14 de marzo. La carrera principal será el domingo 14.",
+        "El calendario 2027 tendrá 24 carreras y 10 sprints, la cifra más alta desde que existe el formato. Según lo publicado, no habrá GP en Barcelona por primera vez desde 1990.",
+        "Aún no se publicaron los horarios de sesiones, por lo que no incluimos conversión horaria todavía.",
+        "Lo que hay que observar: las fechas de presentación de los coches y si algún equipo organiza pruebas privadas adicionales."
+      ],
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/2027-f1-pre-season-testing-dates-confirmed"
     },
     {
       "id": "parrilla-2027-completa-bearman-haas-colapinto-gasly",
@@ -116,21 +116,6 @@
       ],
       "source": "Crash.net",
       "url": "https://www.crash.net/f1/news/1111784/1/cadillac-confirms-f1-test-line-no-colton-herta-after-2027-snub"
-    },
-    {
-      "id": "calendario-2027-24-carreras-10-sprints",
-      "cat": "carrera",
-      "date": "2026-12-10",
-      "title": "Calendario 2027: 24 carreras y 10 sprints",
-      "summary": "La temporada arrancaría el 14 de marzo en Bahréin; regresan Portugal y Turquía.",
-      "body": [
-        "La F1 y la FIA presentaron el calendario de 2027, con 24 Grandes Premios en 22 países y 10 fines de semana con sprint.",
-        "La temporada comenzaría el 14 de marzo con el Gran Premio de Bahréin y cerraría en Abu Dabi, según lo publicado.",
-        "Portugal y Turquía vuelven al calendario, y Mónaco tendría sprint, de acuerdo con ESPN.",
-        "Lo que hay que observar: cómo repercute la carga de 24 fechas en equipos y pilotos."
-      ],
-      "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/formula-1-reveals-calendar-for-2027-season-with-10-sprint-events.5J8ePLyjRuMyWEIDNUKgY4"
     }
   ]
 }

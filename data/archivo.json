@@ -1,6 +1,90 @@
 {
   "articles": [
     {
+      "id": "fia-aprueba-v8-2030-superlicencia-rally",
+      "cat": "tecnica",
+      "date": "2026-12-11",
+      "title": "La FIA confirma los V8 para 2030 y crea una superlicencia para pilotos de rally",
+      "summary": "El Consejo Mundial reunido en Shanghái aprobó el motor de 2,1 litros turbo, según EFE.",
+      "body": [
+        "Según la agencia EFE, la FIA aprobó en su última reunión del año, en Shanghái, el regreso de los motores V8 a la F1 a partir de 2030. Serán unidades de 2,1 litros con turbo y combustible sostenible.",
+        "El reporte indica una masa mínima de unos 150 kilos, alrededor de 100 kW de potencia eléctrica y otros 100 kW disponibles en un modo de adelantamiento.",
+        "También se creó una superlicencia específica para pilotos de Rally1 del WRC desde 2027.",
+        "El reglamento técnico definitivo llegaría al Consejo Mundial en junio de 2027, según lo publicado. Algunos detalles, como el tope de costos de la unidad de potencia, seguían por definirse en el acuerdo previo de noviembre.",
+        "Lo que hay que observar: el texto final de junio y cómo reaccionan los fabricantes actuales."
+      ],
+      "source": "Infobae (EFE)",
+      "url": "https://infobae.com/america/agencias/2026/12/10/los-v8-vuelven-a-la-formula-1-a-partir-de-2030-y-se-introduce-la-superlicencia-de-rally"
+    },
+    {
+      "id": "mclaren-peticion-revision-penalizacion-norris-abu-dabi",
+      "cat": "carrera",
+      "date": "2026-12-11",
+      "title": "McLaren pide revisar la sanción de Norris en Abu Dabi",
+      "summary": "La petición se presentó el 8 de diciembre; revertir una sanción así es muy poco común.",
+      "body": [
+        "McLaren presentó el 8 de diciembre una petición de revisión ante los comisarios por la sanción de cinco segundos a Lando Norris en Abu Dabi, según Formula1.com.",
+        "La penalización lo dejó sin el tercer lugar y, según lo publicado, McLaren cayó al cuarto puesto de constructores, detrás de Red Bull. Los reportes hablan de al menos 10 millones de dólares en ingresos en juego.",
+        "La petición se basa en el Artículo 14 del Código Deportivo Internacional. Los comisarios han dicho que el listón es 'extremadamente alto': hace falta evidencia nueva, significativa y relevante que no existiera al decidir.",
+        "Peticiones anteriores de McLaren, Aston Martin y Ferrari fueron rechazadas. No encontramos una decisión sobre este caso al cierre de esta nota.",
+        "Lo que hay que observar: si los comisarios aceptan siquiera abrir la revisión."
+      ],
+      "source": "Formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK"
+    },
+    {
+      "id": "antonelli-recibe-trofeo-gala-fia-shanghai",
+      "cat": "pilotos",
+      "date": "2026-12-11",
+      "title": "Antonelli recibirá su trofeo de campeón en la gala de la FIA en Shanghái",
+      "summary": "La ceremonia es este sábado 12 de diciembre; el italiano no lo recibió al ganar el título en la Ciudad de México.",
+      "body": [
+        "Kimi Antonelli, campeón de 2026, recibirá el trofeo en la gala de premiación de la FIA en Shanghái, este sábado 12 de diciembre, según Crash.net.",
+        "No lo tuvo en mano al coronarse en la Ciudad de México porque el trofeo se entrega en esa ceremonia anual. Es la primera vez que China la organiza, de acuerdo con la FIA.",
+        "Después del evento, el trofeo iría a la fábrica de Mercedes en Brackley para exhibirse de forma temporal; la FIA lo recupera para el campeón siguiente.",
+        "Max Verstappen y George Russell también estarían presentes, según lo publicado. No encontramos el horario de la gala.",
+        "Lo que hay que observar: los premios del resto de categorías y los discursos de los campeones."
+      ],
+      "source": "Crash.net",
+      "url": "https://www.crash.net/f1/news/1112230/1/when-will-kimi-antonelli-get-his-hands-f1-championship-trophy",
+      "img": "img/noticias/antonelli-ventaja-84.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Kimi Antonelli con Mercedes"
+    },
+    {
+      "id": "antonelli-superlicencia-2027-costo-mas-alto",
+      "cat": "pilotos",
+      "date": "2026-12-11",
+      "title": "Antonelli pagará 1.1 millones de euros por su superlicencia 2027",
+      "summary": "Es la cuota más alta de la parrilla; la suma de los 22 pilotos ronda los 6.5 millones.",
+      "body": [
+        "La superlicencia de Antonelli para 2027 costaría 1,109,570 euros, la más cara de la parrilla, según Azernews y PlanetF1.",
+        "La cuota combina un monto fijo de 12,300 euros y 2,482.5 euros por cada punto del campeonato anterior. Con 442 puntos, el cálculo de Autonocion da 1,109,565 euros, cinco menos que la cifra publicada; no pudimos aclarar la diferencia.",
+        "Entre los 22 pilotos se pagarían unos 6.5 millones de euros, según lo publicado. Los equipos suelen cubrir ese costo.",
+        "Lo que hay que observar: si la FIA ajusta la fórmula para 2028."
+      ],
+      "source": "PlanetF1",
+      "url": "https://www.planetf1.com/news/kimi-antonelli-handed-huge-bill-as-f1-2027-fia-super-licence-costs-revealed",
+      "img": "img/noticias/antonelli-ventaja-84.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Kimi Antonelli con Mercedes"
+    },
+    {
+      "id": "calendario-2027-24-carreras-10-sprints",
+      "cat": "carrera",
+      "date": "2026-12-10",
+      "title": "Calendario 2027: 24 carreras y 10 sprints",
+      "summary": "La temporada arrancaría el 14 de marzo en Bahréin; regresan Portugal y Turquía.",
+      "body": [
+        "La F1 y la FIA presentaron el calendario de 2027, con 24 Grandes Premios en 22 países y 10 fines de semana con sprint.",
+        "La temporada comenzaría el 14 de marzo con el Gran Premio de Bahréin y cerraría en Abu Dabi, según lo publicado.",
+        "Portugal y Turquía vuelven al calendario, y Mónaco tendría sprint, de acuerdo con ESPN.",
+        "Lo que hay que observar: cómo repercute la carga de 24 fechas en equipos y pilotos."
+      ],
+      "source": "Formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/formula-1-reveals-calendar-for-2027-season-with-10-sprint-events.5J8ePLyjRuMyWEIDNUKgY4"
+    },
+    {
       "id": "hadjar-lidera-test-abu-dabi-2026",
       "cat": "carrera",
       "date": "2026-12-10",
