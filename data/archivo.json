@@ -1,6 +1,75 @@
 {
   "articles": [
     {
+      "id": "stewards-rechazan-revision-mclaren-norris-abu-dabi",
+      "cat": "carrera",
+      "date": "2026-12-12",
+      "title": "Los comisarios rechazan la revisión de McLaren y la sanción a Norris se mantiene",
+      "summary": "La petición no superó el umbral exigido, así que Red Bull conserva el tercer lugar de constructores.",
+      "body": [
+        "Los comisarios del GP de Abu Dabi descartaron la petición de derecho de revisión que McLaren presentó contra los cinco segundos de sanción a Lando Norris. La penalización se impuso por salirse de pista y obtener una ventaja duradera frente a George Russell.",
+        "McLaren basaba su caso en las imágenes de la cámara de 360 grados del coche de Norris. Según lo publicado, los comisarios concluyeron que ese material no aportaba una perspectiva adicional sobre las posiciones relativas de los coches y que no alcanzaba el listón necesario para reabrir el caso.",
+        "El efecto es económico y deportivo: con la sanción firme, McLaren termina cuarto en el campeonato de constructores y Red Bull se queda con el tercero. Un medio estimó que la diferencia le cuesta al equipo al menos 10 millones de dólares en premios.",
+        "Lo que hay que observar: si McLaren decide llevar el asunto más lejos o lo da por cerrado, y cómo cambia el criterio de la FIA para los derechos de revisión de cara a 2027."
+      ],
+      "source": "Formula1.com",
+      "url": "https://formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD"
+    },
+    {
+      "id": "colapinto-test-pirelli-abu-dabi-117-vueltas",
+      "cat": "pilotos",
+      "date": "2026-12-12",
+      "title": "Colapinto cerró el año con 117 vueltas en el test de Pirelli en Abu Dabi",
+      "summary": "El argentino trabajó con Alpine en neumáticos para 2027 y fue décimo en la tabla del martes.",
+      "body": [
+        "Franco Colapinto participó en la jornada de pruebas de Pirelli del martes 8 de diciembre en Yas Marina, la última actividad en pista del año. Según lo publicado, completó 117 vueltas con Alpine.",
+        "Medios argentinos lo ubicaron décimo en la clasificación del día, a 1.391 segundos del mejor tiempo, que marcó Isack Hadjar con Red Bull. En un test de neumáticos, el cronómetro importa poco: lo valioso es el volumen de datos.",
+        "Alpine lo eligió para recoger información útil para 2027. Colapinto ya tiene confirmado su asiento junto a Pierre Gasly y analizó los datos en el simulador de la fábrica antes de volver a casa.",
+        "No se publicaron conclusiones técnicas concretas del programa, así que esa parte sigue sin verificarse.",
+        "Lo que hay que observar: cómo se traducen esos datos en el rendimiento del Alpine en la pretemporada de febrero."
+      ],
+      "source": "Perfil (442)",
+      "url": "https://442.perfil.com/noticias/automovilismo/por-que-el-trabajo-de-colapinto-en-los-test-de-pirelli-en-abu-dhabi-fue-clave-para-el-proyecto-2027-de-alpine.phtml",
+      "img": "img/noticias/colapinto-13-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Franco Colapinto en pista"
+    },
+    {
+      "id": "parrilla-2027-completa-bearman-haas-colapinto-gasly",
+      "cat": "equipos",
+      "date": "2026-12-11",
+      "title": "Parrilla 2027 completa: Bearman sigue en Haas y Colapinto con Gasly",
+      "summary": "Los 22 asientos ya tienen dueño; Haas es el único equipo que cambia su dupla, según Formula1.com.",
+      "body": [
+        "Con la renovación de Oliver Bearman en Haas, los 22 asientos de 2027 quedaron ocupados, según el recuento de Formula1.com.",
+        "Racing Bulls mantiene a Liam Lawson y Arvid Lindblad en lugar de dar el lugar al novato Nikola Tsolov. Red Bull sigue con Verstappen e Isack Hadjar, y Antonelli continúa en Mercedes.",
+        "Franco Colapinto seguirá en Alpine junto a Pierre Gasly, como se anunció a fines de agosto. Carlos Sainz y Alex Albon continúan en Williams.",
+        "Según el reporte, Haas es el único equipo que presentará una dupla distinta a la de 2026.",
+        "Lo que hay que observar: la pretemporada de Bahréin, del 24 al 27 de febrero, será el primer examen de estas parejas."
+      ],
+      "source": "Formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+      "img": "img/noticias/colapinto-13-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Franco Colapinto con Alpine"
+    },
+    {
+      "id": "cadillac-test-abu-dabi-drugovich-zhou-sin-herta",
+      "cat": "equipos",
+      "date": "2026-12-10",
+      "title": "Cadillac usó a Drugovich y Zhou en el test; Checo no rodó",
+      "summary": "Colton Herta quedó fuera de la alineación tras no recibir un asiento titular para 2027.",
+      "body": [
+        "Cadillac confirmó a Felipe Drugovich y Zhou Guanyu para el test de Abu Dabi. Checo Pérez y Valtteri Bottas no participaron, según lo publicado.",
+        "Zhou se encargó de los neumáticos prototipo de 2027 y Drugovich cumplió con el requisito de piloto novato en el otro coche.",
+        "Colton Herta tampoco estuvo, después de que el equipo optara por mantener a Bottas junto a Pérez para 2027, según Crash.net.",
+        "No pudimos confirmar vueltas ni tiempos de Cadillac en la jornada.",
+        "Lo que hay que observar: el programa de desarrollo del equipo rumbo a la pretemporada de febrero."
+      ],
+      "source": "Crash.net",
+      "url": "https://www.crash.net/f1/news/1111784/1/cadillac-confirms-f1-test-line-no-colton-herta-after-2027-snub"
+    },
+    {
       "id": "fia-aprueba-v8-2030-superlicencia-rally",
       "cat": "tecnica",
       "date": "2026-12-11",
