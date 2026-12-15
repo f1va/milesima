@@ -1,86 +1,105 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "hero": {
     "kicker": "Tema del día",
-    "title": "Wheatley dirigirá Aston Martin en 2027",
-    "summary": "El británico empieza el 1 de enero y Newey vuelve a concentrarse en el área técnica.",
-    "article": "wheatley-jefe-equipo-aston-martin-2027-newey-tecnico",
+    "title": "Aston Martin rompe con su patrocinador Ondas",
+    "summary": "El equipo terminó la alianza de inmediato tras renuncias de empleados, menos de un mes después de anunciarla.",
+    "article": "aston-martin-rompe-patrocinio-ondas-renuncias-personal",
     "topics": [
-      "mercedes-celebra-titulos-kuala-lumpur-antonelli-russell",
-      "colapinto-simulador-alpine-despedida-tevez-20-diciembre",
-      "cadillac-checo-bottas-pareja-2027-reservas-pendientes",
-      "sainz-78-vueltas-williams-alonso-stroll-sin-rodar-test"
+      "cadillac-motor-ferrari-hasta-2029-propio-2030-checo",
+      "hamilton-plan-ferrari-evitar-choques-leclerc-2027",
+      "red-bull-ford-2027-cambios-motor-verstappen-contrato-2028",
+      "pretemporada-2027-bahrein-24-27-febrero-primera-carrera-12-14-marzo"
     ]
   },
   "articles": [
     {
-      "id": "wheatley-jefe-equipo-aston-martin-2027-newey-tecnico",
+      "id": "aston-martin-rompe-patrocinio-ondas-renuncias-personal",
       "cat": "equipos",
-      "date": "2026-12-13",
-      "title": "Wheatley será el jefe de Aston Martin desde 2027 y Newey vuelve a lo técnico",
-      "summary": "El equipo anunció el 10 de diciembre al británico, que empezará el 1 de enero y reportará a Adrian Newey.",
+      "date": "2026-12-15",
+      "title": "Aston Martin rompe con Ondas tras renuncias de empleados",
+      "summary": "El equipo terminó con efecto inmediato un acuerdo anunciado el 18 de noviembre con la firma de defensa estadounidense.",
       "body": [
-        "Aston Martin confirmó el 10 de diciembre a Jonathan Wheatley como jefe de equipo para 2027. Según lo publicado, comenzará a trabajar el 1 de enero.",
-        "Adrian Newey había ocupado ese cargo de forma interina en 2026. Con la llegada de Wheatley, Newey se concentra de nuevo en el área técnica y en el coche de 2027, el AMR27.",
-        "Wheatley pasó por Red Bull y Sauber/Audi. Según motor.es, dejó Audi en marzo de 2026. The Race informa además que Enrico Cardile fue ascendido a una dirección de rendimiento y técnica.",
-        "Será el cuarto jefe de equipo de Aston Martin en dos años, según lo publicado. Para Fernando Alonso, que no rodó en el test de postemporada, es una señal de que la estructura sigue en reorganización.",
-        "Lo que hay que observar: cómo se reparten funciones Newey, Wheatley y Cardile, y si eso se nota en la pretemporada de Baréin."
-      ],
-      "source": "Racer",
-      "url": "https://racer.com/2026/12/10/aston-martin-appoints-wheatley-as-team-principal"
-    },
-    {
-      "id": "mercedes-celebra-titulos-kuala-lumpur-antonelli-russell",
-      "cat": "carrera",
-      "date": "2026-12-13",
-      "title": "Mercedes celebra sus títulos en Kuala Lumpur con donuts de Antonelli y Russell",
-      "summary": "El evento con Petronas, el 11 de diciembre, reunió a miles de aficionados frente a las Torres Petronas.",
-      "body": [
-        "Mercedes festejó el 11 de diciembre sus dos títulos de 2026 en Kuala Lumpur, junto a su patrocinador Petronas. El acto se llamó \"From Track To You: The Champions Edition\".",
-        "Kimi Antonelli, campeón de pilotos, y George Russell hicieron exhibiciones de trompos en las calles junto a las Torres Petronas, ante miles de aficionados, según Malay Mail.",
-        "Antonelli dijo, según RacingNews365, que todo seguía siendo \"un poco surrealista\". Russell comparó el ambiente con el de un concierto, según The Star.",
-        "Lo que hay que observar: es el último acto de la temporada. Lo siguiente será la presentación de los coches y la pretemporada de febrero."
-      ],
-      "source": "Malay Mail",
-      "url": "https://www.malaymail.com/news/sports/2026/12/11/f1-champions-antonelli-russell-thrill-fans-with-donut-display-at-klcc/246847"
-    },
-    {
-      "id": "cadillac-checo-bottas-pareja-2027-reservas-pendientes",
-      "cat": "equipos",
-      "date": "2026-12-12",
-      "title": "Cadillac ya tiene pareja para 2027: Checo y Bottas, con reserva por definir",
-      "summary": "El equipo confirmó a Valtteri Bottas el 18 de noviembre y dejó fuera a Colton Herta.",
-      "body": [
-        "Cadillac anunció el 18 de noviembre que Valtteri Bottas seguirá en 2027 como compañero de Sergio Pérez. Con ello, el equipo mantiene la misma dupla de su primera temporada.",
-        "Colton Herta, visto durante meses como candidato al segundo asiento, no debutará en la F1 el próximo año, según lo publicado. El equipo indicó que los puestos de piloto de reserva y de pruebas se cubrirán más adelante.",
-        "En octubre, Cadillac comunicó además una extensión multianual para Pérez; motor.es la sitúa hasta 2029, dato que otras fuentes no detallan.",
-        "Cadillac no sumó puntos en su año de debut. Pérez pidió públicamente cambios internos para mejorar en 2027.",
-        "Lo que hay que observar: quién ocupará la reserva y cuánto avanza el coche en la pretemporada de Baréin."
+        "Aston Martin anunció el 13 de diciembre que termina su alianza con Ondas, una empresa estadounidense de tecnología de defensa, con efecto inmediato. El acuerdo se había presentado el 18 de noviembre, antes del GP de Las Vegas.",
+        "Según lo publicado, la decisión llegó horas después de que The Guardian informara que varios empleados renunciaron al pedírseles material promocional para el patrocinador. Ondas había ganado en agosto un contrato para suministrar drones al Ministerio de Defensa de Israel.",
+        "El equipo no explicó públicamente cada salida y no se conocen el valor ni las cláusulas del contrato. Los detalles de las renuncias provienen de un solo medio, así que conviene tomarlos con cautela.",
+        "Aston Martin llega así a 2027 con nuevo jefe de equipo, Jonathan Wheatley, a partir del 1 de enero.",
+        "Lo que hay que observar: qué patrocinador ocupa ese espacio en el AMR27 y si el equipo da una versión oficial más completa."
       ],
       "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/cadillac-completes-f1-2027-driver-pairing/10875162/",
-      "img": "img/noticias/checo-19-sepang.jpg",
-      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
-      "imgAlt": "Sergio Pérez en pista"
+      "url": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/"
     },
     {
-      "id": "sainz-78-vueltas-williams-alonso-stroll-sin-rodar-test",
+      "id": "cadillac-motor-ferrari-hasta-2029-propio-2030-checo",
       "cat": "equipos",
-      "date": "2026-12-13",
-      "title": "Sainz rodó 78 vueltas con Williams; Alonso y Stroll no subieron al Aston Martin",
-      "summary": "En el test de postemporada de Abu Dabi, Jak Crawford manejó el coche de Aston Martin.",
+      "date": "2026-12-15",
+      "title": "Cadillac usará motor Ferrari hasta 2029 y estrenará el suyo en 2030",
+      "summary": "GM retrasó un año su unidad de potencia para hacerla coincidir con el regreso de los V8.",
       "body": [
-        "Carlos Sainz aprovechó el test de postemporada en Abu Dabi para dar 78 vueltas con el Williams FW48, según Diario Motor. El equipo probó piezas y configuraciones distintas.",
-        "En Aston Martin, ni Fernando Alonso ni Lance Stroll rodaron. El coche con neumáticos Pirelli de 2027 lo condujo el piloto de reserva, Jak Crawford, según The Race.",
-        "El test se hizo con los 11 equipos y sirvió sobre todo para recoger datos de los neumáticos de 2027 y dar minutos a pilotos jóvenes.",
-        "No pudimos confirmar en estas fuentes detalles de los contratos de ambos españoles para 2027, así que no los damos por hechos.",
-        "Lo que hay que observar: cómo llega Aston Martin a Baréin con nuevo jefe de equipo y si Williams mejora un coche que Sainz describió como difícil."
+        "Cadillac seguirá como cliente de Ferrari hasta 2029 y presentará su propia unidad de potencia en 2030, cuando entren los V8 de 2,1 litros, según Autosport. Dan Towriss, director ejecutivo del equipo, lo confirmó en Las Vegas.",
+        "La razón es práctica: con los V8 aprobados para 2030, un V6 propio habría corrido una sola temporada. Según lo publicado, GM aprovechará el trabajo ya hecho como base del nuevo motor.",
+        "Para Checo Pérez y Valtteri Bottas, la pareja de 2027, significa tres años más con motor Ferrari mientras el equipo intenta sumar sus primeros puntos tras un debut sin puntos.",
+        "Una fuente consultada señala que la sede de GM para unidades de potencia en Charlotte abriría el 18 de diciembre; no lo pudimos confirmar con otra.",
+        "Lo que hay que observar: cuánto cierra Cadillac la brecha con el coche de 2027 en la pretemporada de Baréin."
       ],
-      "source": "Diario Motor",
-      "url": "https://www.diariomotor.com/competicion/noticia/hadjar-formula-1-abu-dabi-mari-boya/",
-      "img": "img/noticias/sainz-austria.jpg",
-      "imgCredit": "Lukas Raich · CC BY-SA 4.0 · Wikimedia Commons",
-      "imgAlt": "Carlos Sainz con el Williams"
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/cadillac-ditches-plan-to-produce-own-v6-hybrid-engine-ahead-of-f1s-v8-push/10875807/",
+      "img": "img/noticias/checo-19-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Checo Pérez con el Cadillac"
+    },
+    {
+      "id": "hamilton-plan-ferrari-evitar-choques-leclerc-2027",
+      "cat": "pilotos",
+      "date": "2026-12-15",
+      "title": "Hamilton propuso a Ferrari un plan para evitar choques con Leclerc",
+      "summary": "El británico dijo el 3 de diciembre que lo presentó tras Monza y que espera aplicarlo antes de 2027.",
+      "body": [
+        "Lewis Hamilton contó que entregó a Ferrari un plan para manejar sus duelos con Charles Leclerc después del choque en la primera vuelta del GP de Italia. Según Racer, lo explicó el 3 de diciembre.",
+        "Dijo que el equipo dio un gran paso en su segunda temporada juntos y que aún falta definir cómo se actuará en pista para no repetir incidentes en 2027.",
+        "Sobre las órdenes de equipo en Catar, Hamilton las respaldó, pero sugirió que no deben ser algo habitual en Ferrari.",
+        "Ferrari confirmó que Hamilton seguirá en 2027. Algunos medios lo ubican quinto en el campeonato; no cotejamos la cifra con la tabla oficial.",
+        "Lo que hay que observar: si Ferrari publica reglas claras de convivencia entre sus pilotos antes de la pretemporada."
+      ],
+      "source": "Racer",
+      "url": "https://racer.com/2026/12/03/hamilton-says-he-presented-a-plan-for-ferrari-to-implement-racing-rules",
+      "img": "img/noticias/hamilton-quali-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY-SA 4.0 · Wikimedia Commons",
+      "imgAlt": "Lewis Hamilton con el Ferrari"
+    },
+    {
+      "id": "red-bull-ford-2027-cambios-motor-verstappen-contrato-2028",
+      "cat": "tecnica",
+      "date": "2026-12-15",
+      "title": "Red Bull y Ford preparan cambios al motor de 2027 para retener a Verstappen",
+      "summary": "Mekies espera que Max cumpla su contrato, que según Motorsport.com llega a 2028.",
+      "body": [
+        "Red Bull Ford Powertrains planea modificaciones importantes en su unidad de potencia para 2027, según medios como GPblog. Su director técnico, Ben Hodgkinson, dice que las reglas dejan margen para hacerlo.",
+        "Laurent Mekies, jefe de Red Bull, expresó confianza en que Max Verstappen cumpla su contrato, que según Motorsport.com termina en 2028. Verstappen ha dicho que los cambios de motor lo ayudarían a quedarse.",
+        "También se habla de un rediseño aerodinámico de riesgo para el coche de 2027. Varias de estas fuentes no tienen fecha visible, así que tómalo como el estado del proyecto según lo publicado.",
+        "Lo que hay que observar: si el motor mejora desde Baréin, el 24 de febrero, y qué dice Verstappen sobre su futuro."
+      ],
+      "source": "Motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/laurent-mekies-confident-f1-will-make-changes-needed-for-max-verstappen-to-stay/10824818/",
+      "img": "img/noticias/verstappen-fp2-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY-SA 4.0 · Wikimedia Commons",
+      "imgAlt": "Max Verstappen con el Red Bull"
+    },
+    {
+      "id": "pretemporada-2027-bahrein-24-27-febrero-primera-carrera-12-14-marzo",
+      "cat": "carrera",
+      "date": "2026-12-12",
+      "title": "Pretemporada 2027: test en Baréin del 24 al 27 de febrero",
+      "summary": "Las únicas pruebas oficiales preceden al GP de Baréin, con sprint, del 12 al 14 de marzo.",
+      "body": [
+        "No hay Gran Premio este fin de semana ni el próximo: la F1 está en receso. Lo siguiente en pista serán las pruebas oficiales de pretemporada en el circuito de Baréin, del 24 al 27 de febrero de 2027.",
+        "La temporada arrancará con el GP de Baréin, con formato sprint, del 12 al 14 de marzo. La carrera principal será el domingo 14.",
+        "El calendario 2027 tendrá 24 carreras y 10 sprints, la cifra más alta desde que existe el formato. Según lo publicado, no habrá GP en Barcelona por primera vez desde 1990.",
+        "Aún no se publicaron los horarios de sesiones, por lo que no incluimos conversión horaria todavía.",
+        "Lo que hay que observar: las fechas de presentación de los coches y si algún equipo organiza pruebas privadas adicionales."
+      ],
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/2027-f1-pre-season-testing-dates-confirmed"
     },
     {
       "id": "colapinto-simulador-alpine-despedida-tevez-20-diciembre",
@@ -99,22 +118,6 @@
       "img": "img/noticias/colapinto-13-sepang.jpg",
       "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
       "imgAlt": "Franco Colapinto con el Alpine"
-    },
-    {
-      "id": "pretemporada-2027-bahrein-24-27-febrero-primera-carrera-12-14-marzo",
-      "cat": "carrera",
-      "date": "2026-12-12",
-      "title": "Pretemporada 2027: test en Baréin del 24 al 27 de febrero",
-      "summary": "Las únicas pruebas oficiales preceden al GP de Baréin, con sprint, del 12 al 14 de marzo.",
-      "body": [
-        "No hay Gran Premio este fin de semana ni el próximo: la F1 está en receso. Lo siguiente en pista serán las pruebas oficiales de pretemporada en el circuito de Baréin, del 24 al 27 de febrero de 2027.",
-        "La temporada arrancará con el GP de Baréin, con formato sprint, del 12 al 14 de marzo. La carrera principal será el domingo 14.",
-        "El calendario 2027 tendrá 24 carreras y 10 sprints, la cifra más alta desde que existe el formato. Según lo publicado, no habrá GP en Barcelona por primera vez desde 1990.",
-        "Aún no se publicaron los horarios de sesiones, por lo que no incluimos conversión horaria todavía.",
-        "Lo que hay que observar: las fechas de presentación de los coches y si algún equipo organiza pruebas privadas adicionales."
-      ],
-      "source": "RacingNews365",
-      "url": "https://racingnews365.com/2027-f1-pre-season-testing-dates-confirmed"
     }
   ]
 }

@@ -1,6 +1,75 @@
 {
   "articles": [
     {
+      "id": "wheatley-jefe-equipo-aston-martin-2027-newey-tecnico",
+      "cat": "equipos",
+      "date": "2026-12-13",
+      "title": "Wheatley será el jefe de Aston Martin desde 2027 y Newey vuelve a lo técnico",
+      "summary": "El equipo anunció el 10 de diciembre al británico, que empezará el 1 de enero y reportará a Adrian Newey.",
+      "body": [
+        "Aston Martin confirmó el 10 de diciembre a Jonathan Wheatley como jefe de equipo para 2027. Según lo publicado, comenzará a trabajar el 1 de enero.",
+        "Adrian Newey había ocupado ese cargo de forma interina en 2026. Con la llegada de Wheatley, Newey se concentra de nuevo en el área técnica y en el coche de 2027, el AMR27.",
+        "Wheatley pasó por Red Bull y Sauber/Audi. Según motor.es, dejó Audi en marzo de 2026. The Race informa además que Enrico Cardile fue ascendido a una dirección de rendimiento y técnica.",
+        "Será el cuarto jefe de equipo de Aston Martin en dos años, según lo publicado. Para Fernando Alonso, que no rodó en el test de postemporada, es una señal de que la estructura sigue en reorganización.",
+        "Lo que hay que observar: cómo se reparten funciones Newey, Wheatley y Cardile, y si eso se nota en la pretemporada de Baréin."
+      ],
+      "source": "Racer",
+      "url": "https://racer.com/2026/12/10/aston-martin-appoints-wheatley-as-team-principal"
+    },
+    {
+      "id": "mercedes-celebra-titulos-kuala-lumpur-antonelli-russell",
+      "cat": "carrera",
+      "date": "2026-12-13",
+      "title": "Mercedes celebra sus títulos en Kuala Lumpur con donuts de Antonelli y Russell",
+      "summary": "El evento con Petronas, el 11 de diciembre, reunió a miles de aficionados frente a las Torres Petronas.",
+      "body": [
+        "Mercedes festejó el 11 de diciembre sus dos títulos de 2026 en Kuala Lumpur, junto a su patrocinador Petronas. El acto se llamó \"From Track To You: The Champions Edition\".",
+        "Kimi Antonelli, campeón de pilotos, y George Russell hicieron exhibiciones de trompos en las calles junto a las Torres Petronas, ante miles de aficionados, según Malay Mail.",
+        "Antonelli dijo, según RacingNews365, que todo seguía siendo \"un poco surrealista\". Russell comparó el ambiente con el de un concierto, según The Star.",
+        "Lo que hay que observar: es el último acto de la temporada. Lo siguiente será la presentación de los coches y la pretemporada de febrero."
+      ],
+      "source": "Malay Mail",
+      "url": "https://www.malaymail.com/news/sports/2026/12/11/f1-champions-antonelli-russell-thrill-fans-with-donut-display-at-klcc/246847"
+    },
+    {
+      "id": "cadillac-checo-bottas-pareja-2027-reservas-pendientes",
+      "cat": "equipos",
+      "date": "2026-12-12",
+      "title": "Cadillac ya tiene pareja para 2027: Checo y Bottas, con reserva por definir",
+      "summary": "El equipo confirmó a Valtteri Bottas el 18 de noviembre y dejó fuera a Colton Herta.",
+      "body": [
+        "Cadillac anunció el 18 de noviembre que Valtteri Bottas seguirá en 2027 como compañero de Sergio Pérez. Con ello, el equipo mantiene la misma dupla de su primera temporada.",
+        "Colton Herta, visto durante meses como candidato al segundo asiento, no debutará en la F1 el próximo año, según lo publicado. El equipo indicó que los puestos de piloto de reserva y de pruebas se cubrirán más adelante.",
+        "En octubre, Cadillac comunicó además una extensión multianual para Pérez; motor.es la sitúa hasta 2029, dato que otras fuentes no detallan.",
+        "Cadillac no sumó puntos en su año de debut. Pérez pidió públicamente cambios internos para mejorar en 2027.",
+        "Lo que hay que observar: quién ocupará la reserva y cuánto avanza el coche en la pretemporada de Baréin."
+      ],
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/cadillac-completes-f1-2027-driver-pairing/10875162/",
+      "img": "img/noticias/checo-19-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY 4.0 · Wikimedia Commons",
+      "imgAlt": "Sergio Pérez en pista"
+    },
+    {
+      "id": "sainz-78-vueltas-williams-alonso-stroll-sin-rodar-test",
+      "cat": "equipos",
+      "date": "2026-12-13",
+      "title": "Sainz rodó 78 vueltas con Williams; Alonso y Stroll no subieron al Aston Martin",
+      "summary": "En el test de postemporada de Abu Dabi, Jak Crawford manejó el coche de Aston Martin.",
+      "body": [
+        "Carlos Sainz aprovechó el test de postemporada en Abu Dabi para dar 78 vueltas con el Williams FW48, según Diario Motor. El equipo probó piezas y configuraciones distintas.",
+        "En Aston Martin, ni Fernando Alonso ni Lance Stroll rodaron. El coche con neumáticos Pirelli de 2027 lo condujo el piloto de reserva, Jak Crawford, según The Race.",
+        "El test se hizo con los 11 equipos y sirvió sobre todo para recoger datos de los neumáticos de 2027 y dar minutos a pilotos jóvenes.",
+        "No pudimos confirmar en estas fuentes detalles de los contratos de ambos españoles para 2027, así que no los damos por hechos.",
+        "Lo que hay que observar: cómo llega Aston Martin a Baréin con nuevo jefe de equipo y si Williams mejora un coche que Sainz describió como difícil."
+      ],
+      "source": "Diario Motor",
+      "url": "https://www.diariomotor.com/competicion/noticia/hadjar-formula-1-abu-dabi-mari-boya/",
+      "img": "img/noticias/sainz-austria.jpg",
+      "imgCredit": "Lukas Raich · CC BY-SA 4.0 · Wikimedia Commons",
+      "imgAlt": "Carlos Sainz con el Williams"
+    },
+    {
       "id": "stewards-rechazan-revision-mclaren-norris-abu-dabi",
       "cat": "carrera",
       "date": "2026-12-12",
