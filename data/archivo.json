@@ -1,6 +1,75 @@
 {
   "articles": [
     {
+      "id": "aston-martin-rompe-patrocinio-ondas-renuncias-personal",
+      "cat": "equipos",
+      "date": "2026-12-15",
+      "title": "Aston Martin rompe con Ondas tras renuncias de empleados",
+      "summary": "El equipo terminó con efecto inmediato un acuerdo anunciado el 18 de noviembre con la firma de defensa estadounidense.",
+      "body": [
+        "Aston Martin anunció el 13 de diciembre que termina su alianza con Ondas, una empresa estadounidense de tecnología de defensa, con efecto inmediato. El acuerdo se había presentado el 18 de noviembre, antes del GP de Las Vegas.",
+        "Según lo publicado, la decisión llegó horas después de que The Guardian informara que varios empleados renunciaron al pedírseles material promocional para el patrocinador. Ondas había ganado en agosto un contrato para suministrar drones al Ministerio de Defensa de Israel.",
+        "El equipo no explicó públicamente cada salida y no se conocen el valor ni las cláusulas del contrato. Los detalles de las renuncias provienen de un solo medio, así que conviene tomarlos con cautela.",
+        "Aston Martin llega así a 2027 con nuevo jefe de equipo, Jonathan Wheatley, a partir del 1 de enero.",
+        "Lo que hay que observar: qué patrocinador ocupa ese espacio en el AMR27 y si el equipo da una versión oficial más completa."
+      ],
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/"
+    },
+    {
+      "id": "hamilton-plan-ferrari-evitar-choques-leclerc-2027",
+      "cat": "pilotos",
+      "date": "2026-12-15",
+      "title": "Hamilton propuso a Ferrari un plan para evitar choques con Leclerc",
+      "summary": "El británico dijo el 3 de diciembre que lo presentó tras Monza y que espera aplicarlo antes de 2027.",
+      "body": [
+        "Lewis Hamilton contó que entregó a Ferrari un plan para manejar sus duelos con Charles Leclerc después del choque en la primera vuelta del GP de Italia. Según Racer, lo explicó el 3 de diciembre.",
+        "Dijo que el equipo dio un gran paso en su segunda temporada juntos y que aún falta definir cómo se actuará en pista para no repetir incidentes en 2027.",
+        "Sobre las órdenes de equipo en Catar, Hamilton las respaldó, pero sugirió que no deben ser algo habitual en Ferrari.",
+        "Ferrari confirmó que Hamilton seguirá en 2027. Algunos medios lo ubican quinto en el campeonato; no cotejamos la cifra con la tabla oficial.",
+        "Lo que hay que observar: si Ferrari publica reglas claras de convivencia entre sus pilotos antes de la pretemporada."
+      ],
+      "source": "Racer",
+      "url": "https://racer.com/2026/12/03/hamilton-says-he-presented-a-plan-for-ferrari-to-implement-racing-rules",
+      "img": "img/noticias/hamilton-quali-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY-SA 4.0 · Wikimedia Commons",
+      "imgAlt": "Lewis Hamilton con el Ferrari"
+    },
+    {
+      "id": "red-bull-ford-2027-cambios-motor-verstappen-contrato-2028",
+      "cat": "tecnica",
+      "date": "2026-12-15",
+      "title": "Red Bull y Ford preparan cambios al motor de 2027 para retener a Verstappen",
+      "summary": "Mekies espera que Max cumpla su contrato, que según Motorsport.com llega a 2028.",
+      "body": [
+        "Red Bull Ford Powertrains planea modificaciones importantes en su unidad de potencia para 2027, según medios como GPblog. Su director técnico, Ben Hodgkinson, dice que las reglas dejan margen para hacerlo.",
+        "Laurent Mekies, jefe de Red Bull, expresó confianza en que Max Verstappen cumpla su contrato, que según Motorsport.com termina en 2028. Verstappen ha dicho que los cambios de motor lo ayudarían a quedarse.",
+        "También se habla de un rediseño aerodinámico de riesgo para el coche de 2027. Varias de estas fuentes no tienen fecha visible, así que tómalo como el estado del proyecto según lo publicado.",
+        "Lo que hay que observar: si el motor mejora desde Baréin, el 24 de febrero, y qué dice Verstappen sobre su futuro."
+      ],
+      "source": "Motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/laurent-mekies-confident-f1-will-make-changes-needed-for-max-verstappen-to-stay/10824818/",
+      "img": "img/noticias/verstappen-fp2-sepang.jpg",
+      "imgCredit": "Liauzh · CC BY-SA 4.0 · Wikimedia Commons",
+      "imgAlt": "Max Verstappen con el Red Bull"
+    },
+    {
+      "id": "pretemporada-2027-bahrein-24-27-febrero-primera-carrera-12-14-marzo",
+      "cat": "carrera",
+      "date": "2026-12-12",
+      "title": "Pretemporada 2027: test en Baréin del 24 al 27 de febrero",
+      "summary": "Las únicas pruebas oficiales preceden al GP de Baréin, con sprint, del 12 al 14 de marzo.",
+      "body": [
+        "No hay Gran Premio este fin de semana ni el próximo: la F1 está en receso. Lo siguiente en pista serán las pruebas oficiales de pretemporada en el circuito de Baréin, del 24 al 27 de febrero de 2027.",
+        "La temporada arrancará con el GP de Baréin, con formato sprint, del 12 al 14 de marzo. La carrera principal será el domingo 14.",
+        "El calendario 2027 tendrá 24 carreras y 10 sprints, la cifra más alta desde que existe el formato. Según lo publicado, no habrá GP en Barcelona por primera vez desde 1990.",
+        "Aún no se publicaron los horarios de sesiones, por lo que no incluimos conversión horaria todavía.",
+        "Lo que hay que observar: las fechas de presentación de los coches y si algún equipo organiza pruebas privadas adicionales."
+      ],
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/2027-f1-pre-season-testing-dates-confirmed"
+    },
+    {
       "id": "wheatley-jefe-equipo-aston-martin-2027-newey-tecnico",
       "cat": "equipos",
       "date": "2026-12-13",
