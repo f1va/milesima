@@ -1,81 +1,94 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "hero": {
     "kicker": "Tema del día",
-    "title": "Vasseur deja Ferrari; Vigna toma el mando",
-    "summary": "El jefe de Ferrari renunció por razones personales y el equipo buscará relevo antes de 2027.",
-    "article": "vasseur-renuncia-ferrari-vigna-interino",
+    "title": "Ferrari busca jefe tras Vasseur",
+    "summary": "Vigna dirige el equipo de forma interina mientras la Scuderia evalúa candidatos y suenan salidas de otros directivos.",
+    "article": "ferrari-busca-jefe-vigna-interino-candidatos",
     "topics": [
-      "ferrari-sf-27-presentacion-17-febrero-williams-8-febrero",
-      "fia-rechaza-revision-mclaren-norris-abu-dabi",
-      "calendario-2027-24-gp-10-sprints-horarios",
-      "cadillac-motor-ferrari-hasta-2029-propio-2030-checo"
+      "togninalli-ferrari-salida-reportada-ingenieria-pista",
+      "cadillac-hynes-symonds-salen-reestructuracion-budkowski",
+      "cadillac-propietarios-sin-investigacion-penal-eeuu",
+      "pretemporada-2027-bahrein-24-27-febrero-gp-12-marzo"
     ]
   },
   "articles": [
     {
-      "id": "vasseur-renuncia-ferrari-vigna-interino",
+      "id": "ferrari-busca-jefe-vigna-interino-candidatos",
       "cat": "equipos",
-      "date": "2026-12-17",
-      "title": "Vasseur renuncia como jefe de Ferrari y Vigna asume de forma interina",
-      "summary": "Ferrari aceptó el 14 de diciembre su salida inmediata por \"razones personales\" y buscará relevo antes de 2027.",
+      "date": "2026-12-19",
+      "title": "Ferrari abre la búsqueda de un nuevo jefe de equipo",
+      "summary": "Con Vigna al mando de forma interina, la Scuderia evalúa candidatos internos y externos antes de 2027.",
       "body": [
-        "Ferrari anunció el 14 de diciembre que aceptó la renuncia de Fred Vasseur como jefe de equipo, con efecto inmediato. Él alegó razones personales. Había dirigido a la Scuderia desde 2023.",
-        "Según lo publicado, el director ejecutivo Benedetto Vigna asumirá de forma interina la responsabilidad de las actividades del equipo de cara a 2027. Ferrari dice que buscará sustituto antes de la temporada, con candidatos internos o externos.",
-        "Algunos medios han vinculado el puesto con Christian Horner, pero no hay ningún nombramiento confirmado.",
-        "El cambio llega con Lewis Hamilton y Charles Leclerc ya ratificados como pilotos para 2027.",
-        "Lo que hay que observar: quién se queda con el cargo y si se define antes de la presentación del coche, el 17 de febrero."
+        "Tras la salida de Fred Vasseur, Benedetto Vigna, director ejecutivo de Ferrari, dirige el equipo de forma interina. Vasseur dejó los cargos de jefe de equipo y director general por motivos personales.",
+        "Ferrari dijo que estudiará candidatos de dentro y de fuera de la casa, con la meta de tener un responsable permanente antes del arranque de 2027.",
+        "La prensa ha mencionado a Jerome d'Ambrosio, subdirector del equipo, como la opción interna más sencilla, según The Race. También suenan Andrea Stella (McLaren), Massimo Rivola y Antonello Coletta. Stella se ha distanciado de los rumores.",
+        "El nombre de Christian Horner reaparece, pero no hay confirmación de contactos. Un medio asegura que Vigna no lo descartó; otro, citando reportes italianos, que ya está fuera de la lista. Es especulación.",
+        "Lo que hay que observar: si el nombramiento llega antes de las presentaciones de los coches de 2027."
+      ],
+      "source": "PlanetF1",
+      "url": "https://www.planetf1.com/news/fred-vasseur-quits-ferrari"
+    },
+    {
+      "id": "togninalli-ferrari-salida-reportada-ingenieria-pista",
+      "cat": "equipos",
+      "date": "2026-12-19",
+      "title": "Ferrari: se reporta la salida de Matteo Togninalli",
+      "summary": "El jefe de ingeniería de pista dejaría la Scuderia tras 16 años, según PlanetF1; Ferrari no lo ha confirmado.",
+      "body": [
+        "PlanetF1 informa que Matteo Togninalli, responsable de ingeniería de pista de Ferrari, sería el siguiente en irse tras la salida de Vasseur. Llevaría 16 años en el equipo.",
+        "La publicación lo vincula con el reordenamiento de funciones que habría asumido Vigna. No hemos encontrado un comunicado oficial de Ferrari, así que debe tratarse como reporte sin confirmar.",
+        "Otros medios hablan de tensiones durante la temporada con los pilotos, pero ese punto no está verificado.",
+        "Lo que hay que observar: un comunicado de Ferrari y quién ocuparía el puesto con el coche de 2027 en desarrollo."
+      ],
+      "source": "PlanetF1",
+      "url": "https://www.planetf1.com/home-page/ferrari-chief-reportedly-leave-fred-vasseur"
+    },
+    {
+      "id": "cadillac-hynes-symonds-salen-reestructuracion-budkowski",
+      "cat": "equipos",
+      "date": "2026-12-19",
+      "title": "Cadillac pierde a Hynes y Symonds tras su debut",
+      "summary": "Dos directivos clave se van mientras Budkowski reorienta al equipo de Checo Pérez y Bottas.",
+      "body": [
+        "Marc Hynes, director de carreras y aliado de largo plazo de Lewis Hamilton, y Pat Symonds, consultor ejecutivo de ingeniería, dejan Cadillac, según Racer, The Race y otros medios.",
+        "Hynes llegó en febrero de 2026. Symonds estaba desde enero de 2025. Ambos fueron fichados bajo Graeme Lowdon, reemplazado en agosto por Marcin Budkowski.",
+        "Budkowski aplica cambios de cara a 2027, el año en que Checo Pérez y Valtteri Bottas buscarán sus primeros puntos. No está claro si Cadillac nombrará reemplazos directos y no vimos un comunicado oficial.",
+        "Lo que hay que observar: el organigrama técnico y deportivo antes de la pretemporada en Baréin."
       ],
       "source": "Racer",
-      "url": "https://racer.com/2026/12/14/vasseur-resigns-as-ferrari-team-principal-with-immediate-effect-for-personal-reasons"
+      "url": "https://racer.com/2026/12/15/hynes-and-symonds-depart-cadillac"
     },
     {
-      "id": "ferrari-sf-27-presentacion-17-febrero-williams-8-febrero",
+      "id": "cadillac-propietarios-sin-investigacion-penal-eeuu",
       "cat": "equipos",
-      "date": "2026-12-17",
-      "title": "Ferrari presentará el SF-27 el 17 de febrero; Williams abre el 8",
-      "summary": "Los primeros lanzamientos de 2027 ya tienen fecha, antes del evento conjunto de la F1 en Milán.",
+      "date": "2026-12-19",
+      "title": "Fiscales de EE. UU. no acusarán a aseguradoras ligadas a Cadillac",
+      "summary": "Sigue abierta una indagatoria de la SEC; la decisión no equivale a una declaración de inocencia.",
       "body": [
-        "Ferrari confirmó que su coche de 2027 se llamará SF-27 y que lo presentará en Maranello el 17 de febrero. El anuncio lo hizo Benedetto Vigna el 16 de diciembre, dos días después de la salida de Vasseur.",
-        "Según lo publicado, Williams será el primer equipo en mostrar su monoplaza: el 8 de febrero en Londres.",
-        "La F1 prepara además un evento de lanzamiento de temporada en Milán el 18 de febrero. Ese dato lo vimos en pocas fuentes, así que conviene tomarlo como provisional.",
-        "La pretemporada en Baréin está prevista del 24 al 27 de febrero.",
-        "Lo que hay que observar: cuántos equipos más fijan fecha y qué tanto se parecen los coches presentados a los que llegarán a Baréin."
+        "Fiscales federales informaron en noviembre a tres aseguradoras vinculadas a Mark Walter, accionista de Cadillac F1, que no enfrentarán cargos penales. Group 1001, que dirige el CEO de Cadillac, Dan Towriss, lo hizo público el miércoles.",
+        "La carta del 9 de noviembre no impide acciones futuras, y los fiscales aclararon que no es un hallazgo de inocencia.",
+        "Según el Wall Street Journal, Guggenheim Partners también dejó de ser objetivo penal. La investigación conjunta con la SEC continúa.",
+        "TWG dice que una revisión externa para reguladores de varios estados no halló irregularidades.",
+        "Lo que hay que observar: el desenlace del frente de la SEC, que no está cerrado."
+      ],
+      "source": "Autosport",
+      "url": "https://autosport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883315"
+    },
+    {
+      "id": "pretemporada-2027-bahrein-24-27-febrero-gp-12-marzo",
+      "cat": "carrera",
+      "date": "2026-12-19",
+      "title": "Pretemporada 2027: cuatro días en Baréin del 24 al 27 de febrero",
+      "summary": "La F1 concentra los ensayos en un solo test y abre el año en Baréin el 12-14 de marzo, según lo publicado.",
+      "body": [
+        "La F1 tendrá una sola pretemporada en 2027, en el circuito de Sakhir, del 24 al 27 de febrero, según el calendario oficial y RacingNews365. Pasa de tres a cuatro días por la complejidad del reglamento.",
+        "El Gran Premio de Baréin, primera fecha del año, sería del 12 al 14 de marzo.",
+        "Una publicación habló de un shakeout en Barcelona y dos tests; contradice a las demás fuentes, por lo que no lo damos por válido.",
+        "Lo que hay que observar: cuánto tiempo de pista tendrán Cadillac y Alpine para conocer sus coches antes del arranque."
       ],
       "source": "RacingNews365",
-      "url": "https://racingnews365.com/ferrari-confirm-2027-f1-launch-date-and-car-name"
-    },
-    {
-      "id": "fia-rechaza-revision-mclaren-norris-abu-dabi",
-      "cat": "carrera",
-      "date": "2026-12-17",
-      "title": "La FIA rechaza la revisión de McLaren y la sanción a Norris se mantiene",
-      "summary": "La penalización de 5 segundos en Abu Dabi deja a McLaren cuarto y a Red Bull tercero en constructores.",
-      "body": [
-        "La FIA rechazó el 11 de diciembre la petición de McLaren de revisar la sanción de cinco segundos a Lando Norris en el GP de Abu Dabi. La audiencia fue virtual.",
-        "Según los reportes, el equipo no cumplió los cuatro criterios necesarios para reabrir el caso. Con ello la sanción sigue vigente.",
-        "El castigo cambió a McLaren y Red Bull en la clasificación final de constructores: McLaren termina cuarto y Red Bull tercero.",
-        "McLaren dijo que acata la decisión, aunque en un comunicado planteó preguntas que quiere ver respondidas. No conocemos el detalle de esas preguntas.",
-        "Lo que hay que observar: si el equipo aclara si da el caso por cerrado o busca otra vía."
-      ],
-      "source": "Crash.net",
-      "url": "https://www.crash.net/f1/news/1112365/1/mclaren-wants-two-fundamental-questions-answered-after-penalty-review-denied"
-    },
-    {
-      "id": "calendario-2027-24-gp-10-sprints-horarios",
-      "cat": "carrera",
-      "date": "2026-12-17",
-      "title": "Calendario 2027: 24 Grandes Premios y 10 sprints",
-      "summary": "La temporada arranca en Baréin el 14 de marzo y cierra en Abu Dabi el 12 de diciembre.",
-      "body": [
-        "La F1 confirmó un calendario de 24 Grandes Premios para 2027, con 10 fines de semana de sprint, cuatro más que en 2026.",
-        "La temporada comienza en Baréin, con carrera el 14 de marzo, y termina en Abu Dabi el 12 de diciembre.",
-        "La F1 también publicó los horarios de las carreras. Aún no hay GP en las próximas semanas, por lo que no corresponde una tabla de horarios de fin de semana.",
-        "Una publicación señala que las fechas en Medio Oriente dependen de la situación regional. Es una advertencia de un solo medio.",
-        "Lo que hay que observar: cómo reparten los equipos su desarrollo con tantos sprints."
-      ],
-      "source": "La Nación",
-      "url": "https://www.lanacion.com.ar/deportes/automovilismo/temporada-2027-de-la-formula-1-este-es-el-calendario-completo-de-carreras-nid16122026/"
+      "url": "https://racingnews365.com/2027-f1-pre-season-testing-dates-confirmed"
     },
     {
       "id": "cadillac-motor-ferrari-hasta-2029-propio-2030-checo",

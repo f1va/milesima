@@ -1,6 +1,70 @@
 {
   "articles": [
     {
+      "id": "vasseur-renuncia-ferrari-vigna-interino",
+      "cat": "equipos",
+      "date": "2026-12-17",
+      "title": "Vasseur renuncia como jefe de Ferrari y Vigna asume de forma interina",
+      "summary": "Ferrari aceptó el 14 de diciembre su salida inmediata por \"razones personales\" y buscará relevo antes de 2027.",
+      "body": [
+        "Ferrari anunció el 14 de diciembre que aceptó la renuncia de Fred Vasseur como jefe de equipo, con efecto inmediato. Él alegó razones personales. Había dirigido a la Scuderia desde 2023.",
+        "Según lo publicado, el director ejecutivo Benedetto Vigna asumirá de forma interina la responsabilidad de las actividades del equipo de cara a 2027. Ferrari dice que buscará sustituto antes de la temporada, con candidatos internos o externos.",
+        "Algunos medios han vinculado el puesto con Christian Horner, pero no hay ningún nombramiento confirmado.",
+        "El cambio llega con Lewis Hamilton y Charles Leclerc ya ratificados como pilotos para 2027.",
+        "Lo que hay que observar: quién se queda con el cargo y si se define antes de la presentación del coche, el 17 de febrero."
+      ],
+      "source": "Racer",
+      "url": "https://racer.com/2026/12/14/vasseur-resigns-as-ferrari-team-principal-with-immediate-effect-for-personal-reasons"
+    },
+    {
+      "id": "ferrari-sf-27-presentacion-17-febrero-williams-8-febrero",
+      "cat": "equipos",
+      "date": "2026-12-17",
+      "title": "Ferrari presentará el SF-27 el 17 de febrero; Williams abre el 8",
+      "summary": "Los primeros lanzamientos de 2027 ya tienen fecha, antes del evento conjunto de la F1 en Milán.",
+      "body": [
+        "Ferrari confirmó que su coche de 2027 se llamará SF-27 y que lo presentará en Maranello el 17 de febrero. El anuncio lo hizo Benedetto Vigna el 16 de diciembre, dos días después de la salida de Vasseur.",
+        "Según lo publicado, Williams será el primer equipo en mostrar su monoplaza: el 8 de febrero en Londres.",
+        "La F1 prepara además un evento de lanzamiento de temporada en Milán el 18 de febrero. Ese dato lo vimos en pocas fuentes, así que conviene tomarlo como provisional.",
+        "La pretemporada en Baréin está prevista del 24 al 27 de febrero.",
+        "Lo que hay que observar: cuántos equipos más fijan fecha y qué tanto se parecen los coches presentados a los que llegarán a Baréin."
+      ],
+      "source": "RacingNews365",
+      "url": "https://racingnews365.com/ferrari-confirm-2027-f1-launch-date-and-car-name"
+    },
+    {
+      "id": "fia-rechaza-revision-mclaren-norris-abu-dabi",
+      "cat": "carrera",
+      "date": "2026-12-17",
+      "title": "La FIA rechaza la revisión de McLaren y la sanción a Norris se mantiene",
+      "summary": "La penalización de 5 segundos en Abu Dabi deja a McLaren cuarto y a Red Bull tercero en constructores.",
+      "body": [
+        "La FIA rechazó el 11 de diciembre la petición de McLaren de revisar la sanción de cinco segundos a Lando Norris en el GP de Abu Dabi. La audiencia fue virtual.",
+        "Según los reportes, el equipo no cumplió los cuatro criterios necesarios para reabrir el caso. Con ello la sanción sigue vigente.",
+        "El castigo cambió a McLaren y Red Bull en la clasificación final de constructores: McLaren termina cuarto y Red Bull tercero.",
+        "McLaren dijo que acata la decisión, aunque en un comunicado planteó preguntas que quiere ver respondidas. No conocemos el detalle de esas preguntas.",
+        "Lo que hay que observar: si el equipo aclara si da el caso por cerrado o busca otra vía."
+      ],
+      "source": "Crash.net",
+      "url": "https://www.crash.net/f1/news/1112365/1/mclaren-wants-two-fundamental-questions-answered-after-penalty-review-denied"
+    },
+    {
+      "id": "calendario-2027-24-gp-10-sprints-horarios",
+      "cat": "carrera",
+      "date": "2026-12-17",
+      "title": "Calendario 2027: 24 Grandes Premios y 10 sprints",
+      "summary": "La temporada arranca en Baréin el 14 de marzo y cierra en Abu Dabi el 12 de diciembre.",
+      "body": [
+        "La F1 confirmó un calendario de 24 Grandes Premios para 2027, con 10 fines de semana de sprint, cuatro más que en 2026.",
+        "La temporada comienza en Baréin, con carrera el 14 de marzo, y termina en Abu Dabi el 12 de diciembre.",
+        "La F1 también publicó los horarios de las carreras. Aún no hay GP en las próximas semanas, por lo que no corresponde una tabla de horarios de fin de semana.",
+        "Una publicación señala que las fechas en Medio Oriente dependen de la situación regional. Es una advertencia de un solo medio.",
+        "Lo que hay que observar: cómo reparten los equipos su desarrollo con tantos sprints."
+      ],
+      "source": "La Nación",
+      "url": "https://www.lanacion.com.ar/deportes/automovilismo/temporada-2027-de-la-formula-1-este-es-el-calendario-completo-de-carreras-nid16122026/"
+    },
+    {
       "id": "aston-martin-rompe-patrocinio-ondas-renuncias-personal",
       "cat": "equipos",
       "date": "2026-12-15",
